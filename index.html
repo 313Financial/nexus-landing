@@ -465,6 +465,23 @@
     .consent-row { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px; font-size: 12px; color: var(--text2); line-height: 1.5; }
     .consent-row input[type="checkbox"] { accent-color: var(--gold); margin-top: 2px; }
     .consent-row a { color: var(--gold); text-decoration: underline; }
+    .demo-form { max-width: 560px; margin: 0 auto 16px; text-align: left; }
+    .demo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 18px; }
+    .demo-field { display: flex; flex-direction: column; gap: 6px; }
+    .demo-field label, .demo-choice legend { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text2); }
+    .demo-field label span, .demo-choice legend span { color: var(--muted); text-transform: none; letter-spacing: .5px; }
+    .demo-field .cta-input { width: 100%; }
+    .demo-field textarea.cta-input { resize: vertical; min-height: 80px; }
+    .demo-choice { border: 0; padding: 0; margin: 0 0 18px; }
+    .demo-choice legend { margin-bottom: 8px; padding: 0; }
+    .demo-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .demo-chips label { position: relative; cursor: pointer; }
+    .demo-chips input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+    .demo-chips span { display: inline-block; padding: 8px 14px; border: 1px solid var(--border); border-radius: var(--r); font-size: 13px; color: var(--text2); background: var(--bg2); transition: all .15s; }
+    .demo-chips input:checked + span { border-color: var(--gold); color: var(--gold); background: rgba(200,169,110,.09); }
+    .demo-chips input:focus-visible + span { outline: 2px solid var(--gold); outline-offset: 2px; }
+    .demo-submit { display: block; width: 100%; margin-top: 14px; }
+    @media (max-width: 600px) { .demo-grid { grid-template-columns: 1fr; } }
     .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
     @media (max-width: 768px) {
       .container { padding: 0 20px; }
@@ -938,16 +955,38 @@
         <div class="cta-inner">
           <div class="section-label">Book a Demo</div>
           <h2 id="cta-heading">See Nexus<br /><em>in action.</em></h2>
-          <p>Leave your email and we will arrange a live walkthrough at a time that suits you. We will set your firm up, import your clients and get your team trained.</p>
-          <div class="cta-form" role="form" aria-label="Book a demo">
-            <label for="cta-email" class="sr-only">Your email address</label>
-            <input type="email" id="cta-email" class="cta-input" placeholder="your@email.com" autocomplete="email" />
-            <button class="btn-primary btn-lg" onclick="handleCTA()" type="button">Book a Demo</button>
-          </div>
-          <div style="max-width:440px; margin:12px auto 16px; text-align:left;">
-            <div class="consent-row"><input type="checkbox" id="consent-privacy" /><label for="consent-privacy">I agree to the <a href="/privacy" target="_blank">Privacy Policy</a> and <a href="/terms" target="_blank">Terms of Service</a>.</label></div>
-            <div class="consent-row"><input type="checkbox" id="consent-marketing" /><label for="consent-marketing">I'd like to receive product updates and news by email. You can unsubscribe at any time.</label></div>
-          </div>
+          <p>Answer four quick questions, then pick a time that suits you in our diary. On the call we will show you Nexus, then set your firm up, import your clients and get your team trained.</p>
+          <form class="demo-form" id="demo-form" aria-label="Book a demo" onsubmit="event.preventDefault(); handleCTA();">
+            <div class="demo-grid">
+              <div class="demo-field"><label for="d-name">Your name</label><input id="d-name" class="cta-input" autocomplete="name" maxlength="120" required /></div>
+              <div class="demo-field"><label for="cta-email">Email</label><input type="email" id="cta-email" class="cta-input" autocomplete="email" maxlength="200" required /></div>
+              <div class="demo-field"><label for="d-phone">Phone</label><input type="tel" id="d-phone" class="cta-input" autocomplete="tel" maxlength="40" required /></div>
+              <div class="demo-field"><label for="d-firm">Firm name</label><input id="d-firm" class="cta-input" autocomplete="organization" maxlength="160" required /></div>
+            </div>
+            <fieldset class="demo-choice">
+              <legend>How many advisers?</legend>
+              <div class="demo-chips">
+                <label><input type="radio" name="advisers" value="Just me" required /><span>Just me</span></label>
+                <label><input type="radio" name="advisers" value="2 to 5" /><span>2 to 5</span></label>
+                <label><input type="radio" name="advisers" value="6 to 15" /><span>6 to 15</span></label>
+                <label><input type="radio" name="advisers" value="16 or more" /><span>16 or more</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="demo-choice">
+              <legend>What do you use now?</legend>
+              <div class="demo-chips">
+                <label><input type="radio" name="system" value="Spreadsheets or email" required /><span>Spreadsheets or email</span></label>
+                <label><input type="radio" name="system" value="Another CRM" /><span>Another CRM</span></label>
+                <label><input type="radio" name="system" value="Nothing yet" /><span>Nothing yet</span></label>
+              </div>
+            </fieldset>
+            <div class="demo-field"><label for="d-notes">Anything you want us to cover? <span>(optional)</span></label><textarea id="d-notes" class="cta-input" rows="3" maxlength="2000"></textarea></div>
+            <div style="margin-top:16px;">
+              <div class="consent-row"><input type="checkbox" id="consent-privacy" /><label for="consent-privacy">I agree to the <a href="/privacy" target="_blank">Privacy Policy</a> and <a href="/terms" target="_blank">Terms of Service</a>.</label></div>
+              <div class="consent-row"><input type="checkbox" id="consent-marketing" /><label for="consent-marketing">I'd like to receive product updates and news by email. You can unsubscribe at any time.</label></div>
+            </div>
+            <button class="btn-primary btn-lg demo-submit" id="demo-submit" type="submit">Choose a time</button>
+          </form>
           <div class="cta-note">No long contracts &nbsp;·&nbsp; Personal onboarding &nbsp;·&nbsp; Cancel anytime</div>
           <div class="cta-msg" id="cta-msg" role="status" aria-live="polite"></div>
         </div>
@@ -1029,45 +1068,47 @@
         if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleFaq(q); }
       });
     });
+    const DIARYPATH_DEMO = 'https://diarypath.tech/book/p3-technologies/p3-demo';
     async function handleCTA() {
-      const input = document.getElementById('cta-email');
-      const msg   = document.getElementById('cta-msg');
-      const btn   = document.querySelector('.cta-form .btn-primary');
-      const email = input.value.trim();
-      if (!email || !email.includes('@') || !email.includes('.')) {
-        input.style.borderColor = '#c45c5c';
-        setTimeout(() => input.style.borderColor = '', 2000);
+      const form = document.getElementById('demo-form');
+      const msg  = document.getElementById('cta-msg');
+      const btn  = document.getElementById('demo-submit');
+      const val  = id => document.getElementById(id).value.trim();
+      const pick = n => (form.querySelector('input[name="' + n + '"]:checked') || {}).value || '';
+      msg.textContent = '';
+      msg.style.color = '';
+      if (!form.reportValidity()) return;
+      const name = val('d-name'), email = val('cta-email'), phone = val('d-phone'), firm = val('d-firm'), notes = val('d-notes');
+      const advisers = pick('advisers'), system = pick('system');
+      if (!advisers || !system) {
+        msg.style.color = '#c45c5c';
+        msg.textContent = 'Please answer both questions.';
         return;
       }
-      btn.textContent = 'Saving...';
       btn.disabled = true;
-      input.disabled = true;
+      btn.textContent = 'Opening the diary...';
+      // Keep the email as a lead in case they leave before picking a time. Never hold up the booking.
       try {
-        const { createClient } = supabase;
-        const sb = createClient(
-          'https://tmysyioozcnulwqezvvr.supabase.co',
-          'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRteXN5aW9vemNudWx3cWV6dnZyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ0NzcyNDksImV4cCI6MjA5MDA1MzI0OX0.HUN05E7pGJapVtCcyAmflnakBdlMQ5Udnj8wNDT_TCc'
-        );
-        const { error } = await sb.from('waitlist').insert({ email, source: 'landing_demo_request' });
-        if (error && error.code === '23505') {
-          msg.textContent = "Thanks, we already have your details. We'll be in touch shortly.";
-        } else if (error) {
-          throw error;
-        } else {
-          msg.textContent = "Thanks. We'll be in touch shortly to arrange your demo.";
-          btn.textContent = 'Request sent';
-          btn.style.background = '#52a37a';
+        if (window.supabase) {
+          const sb = supabase.createClient(
+            'https://tmysyioozcnulwqezvvr.supabase.co',
+            'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRteXN5aW9vemNudWx3cWV6dnZyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ0NzcyNDksImV4cCI6MjA5MDA1MzI0OX0.HUN05E7pGJapVtCcyAmflnakBdlMQ5Udnj8wNDT_TCc'
+          );
+          await Promise.race([
+            sb.from('waitlist').insert({ email, source: 'landing_demo_booking' }),
+            new Promise(r => setTimeout(r, 2500))
+          ]);
         }
-      } catch {
-        btn.textContent = 'Book a Demo';
-        btn.disabled = false;
-        input.disabled = false;
-        msg.textContent = 'Something went wrong. Please email hello@nexus-crm.co.uk';
-      }
+      } catch (e) {}
+      const q = new URLSearchParams({
+        name, email, phone,
+        firm_name: firm,
+        how_many_advisers: advisers,
+        what_do_you_use_now: system
+      });
+      if (notes) q.set('anything_you_want_us_to_cover', notes);
+      window.location.href = DIARYPATH_DEMO + '?' + q.toString();
     }
-    document.getElementById('cta-email').addEventListener('keydown', e => {
-      if (e.key === 'Enter') handleCTA();
-    });
     document.querySelectorAll('a[href^="#"]').forEach(a => {
       a.addEventListener('click', e => {
         const target = document.querySelector(a.getAttribute('href'));
