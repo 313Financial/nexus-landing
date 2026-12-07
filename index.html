@@ -272,14 +272,6 @@
     .btn-primary:hover { background: var(--gold2); color: var(--bg); }
     .btn-lg { font-size: 15px; padding: 13px 28px; border-radius: var(--r2); }
     .hero { padding: 100px 0 80px; text-align: center; }
-    .hero-badge {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: var(--gold-d); border: 1px solid rgba(200,169,110,0.2);
-      padding: 6px 14px; border-radius: 20px;
-      font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--gold);
-      letter-spacing: 1px; text-transform: uppercase; margin-bottom: 28px;
-    }
-    .hero-badge-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ok); animation: pip 2s infinite; }
     @keyframes pip { 0%,100%{opacity:1;} 50%{opacity:.2;} }
     h1 {
       font-family: 'Cormorant Garamond', serif;
@@ -333,12 +325,13 @@
     .p-line:last-child { width: 70%; }
     .preview-glow { position: absolute; bottom: -60px; left: 50%; transform: translateX(-50%); width: 60%; height: 120px; background: radial-gradient(ellipse, rgba(200,169,110,0.12) 0%, transparent 70%); pointer-events: none; }
     .logos-section { padding: 40px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); margin-bottom: 80px; }
-    .logos-label { text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--muted); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 28px; }
+    .logos-label { margin-bottom: 24px; }
+    .plain-label { text-align: center; font-family: 'Outfit', sans-serif; font-size: 14px; font-weight: 400; color: var(--muted); letter-spacing: 0; text-transform: none; margin: 0 0 20px; }
     .logos-row { display: flex; align-items: center; justify-content: center; gap: 48px; flex-wrap: wrap; }
     .logo-pill { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--muted); opacity: .6; letter-spacing: 1px; }
     .section-label { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--gold); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 12px; }
     h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(32px, 4vw, 52px); font-weight: 600; line-height: 1.1; letter-spacing: -.3px; margin-bottom: 18px; }
-    h2 em { font-style: italic; color: var(--gold); }
+    h2 em { font-style: normal; color: inherit; }
     h3 { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 500; margin-bottom: 8px; }
     .section-sub { font-size: 16px; color: var(--text2); max-width: 560px; line-height: 1.7; margin-bottom: 52px; font-weight: 300; }
     .problem { padding: 80px 0; }
@@ -567,10 +560,6 @@
   <main>
     <section class="hero" aria-labelledby="hero-heading">
       <div class="container">
-        <div class="hero-badge" role="status" aria-live="polite">
-          <span class="hero-badge-dot" aria-hidden="true"></span>
-          Now live for UK brokers
-        </div>
         <h1 id="hero-heading">The CRM built for<br /><em>commercial finance.</em><br />Not adapted for it.</h1>
         <p class="hero-sub">Every other CRM makes you adapt your workflow to fit their software. Nexus was built by a <strong>commercial finance broker</strong> who got tired of compromising and built the tool they actually needed.</p>
         <div class="hero-actions">
@@ -631,7 +620,7 @@
     </div>
     <section class="logos-section" aria-label="Integrations and compatibility">
       <div class="container">
-        <div class="logos-label">Connected to the tools brokers rely on</div>
+        <div class="logos-label plain-label">Connected to the tools brokers rely on</div>
         <div class="logos-row">
           <span class="logo-pill">Twenty7Tec</span>
           <span class="logo-pill">Companies House</span>
@@ -655,7 +644,6 @@
     </section>
     <section class="problem" aria-labelledby="problem-heading">
       <div class="container">
-        <div class="section-label">The Problem</div>
         <h2 id="problem-heading">Generic CRMs don't<br /><em>speak your language.</em></h2>
         <p class="section-sub">HubSpot doesn't know what a DIP is. Salesforce has never heard of an LTV. You shouldn't need to explain your business to your own software.</p>
         <div class="problem-grid">
@@ -684,7 +672,7 @@
     </section>
     <section class="loan-types" aria-labelledby="loan-types-heading">
       <div class="container">
-        <div class="section-label" style="text-align:center; margin-bottom:20px;">Built for every product type</div>
+        <h3 id="loan-types-heading" class="plain-label">Built for every product type</h3>
         <div class="loan-grid" role="list">
           <div class="loan-card" role="listitem"><div class="loan-name">BTL</div><div class="loan-desc">Buy to let</div></div>
           <div class="loan-card" role="listitem"><div class="loan-name">Bridging</div><div class="loan-desc">Short term</div></div>
@@ -698,7 +686,6 @@
     </section>
     <section class="features" id="features" aria-labelledby="features-heading">
       <div class="container">
-        <div class="section-label">Features</div>
         <h2 id="features-heading">Everything a broker<br /><em>actually needs.</em></h2>
         <p class="section-sub">No feature bloat. No paying for tools you'll never use. Just the things that make your working day faster, cleaner and more profitable.</p>
         <div class="features-grid" role="list">
@@ -815,7 +802,6 @@
     </section>
     <section class="how" aria-labelledby="how-heading">
       <div class="container">
-        <div class="section-label" style="text-align:center">How It Works</div>
         <h2 id="how-heading" style="text-align:center; max-width:500px; margin:0 auto 16px"><em>One form.</em> Everything else is automatic.</h2>
         <p class="section-sub" style="text-align:center; margin:0 auto 52px">Send your intake form to a client. By the time you open Nexus, everything is already done.</p>
         <div class="steps" role="list">
@@ -828,7 +814,6 @@
     </section>
     <section class="integrations" id="integrations" aria-labelledby="integrations-heading">
       <div class="container">
-        <div class="section-label">Integrations</div>
         <h2 id="integrations-heading">Connects to<br /><em>your whole stack.</em></h2>
         <p class="section-sub">Nexus sits at the centre of your workflow, pulling data in from every source and pushing it where it needs to go.</p>
         <div class="int-grid" role="list">
@@ -843,7 +828,6 @@
     </section>
     <section class="pricing" id="pricing" aria-labelledby="pricing-heading">
       <div class="container">
-        <div class="section-label" style="text-align:center">Pricing</div>
         <h2 id="pricing-heading" style="text-align:center; max-width:400px; margin:0 auto 12px">Priced for<br /><em>brokerages.</em></h2>
         <p class="section-sub" style="text-align:center; margin:0 auto 52px">No long term contracts. Every core feature included at each tier, with optional extras when you want them.</p>
         <div class="pricing-grid" role="list">
@@ -905,7 +889,6 @@
     </section>
     <section class="faq" id="faq" aria-labelledby="faq-heading">
       <div class="container">
-        <div class="section-label" style="text-align:center">FAQ</div>
         <h2 id="faq-heading" style="text-align:center; margin-bottom:44px">Common <em>questions.</em></h2>
         <div class="faq-list" role="list">
           <div class="faq-item" role="listitem"><div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false" role="button" tabindex="0">What makes Nexus different from HubSpot or Salesforce?<span class="faq-icon" aria-hidden="true">+</span></div><div class="faq-a">Nexus is built specifically for commercial finance, not adapted from a generic CRM. It understands BTL, bridging, development finance, DIP stages, LTV and lender workflows out of the box. You don't need to configure anything. It works the way you already work.</div></div>
@@ -924,7 +907,6 @@
     <section class="about-section" id="about" aria-labelledby="about-heading">
       <div class="container">
         <div class="about-inner">
-          <div class="section-label">Our Story</div>
           <h2 id="about-heading" style="margin-bottom:24px">Built by a broker<br /><em>who needed it.</em></h2>
           <p>Nexus CRM started because no CRM on the market understood commercial finance. Every platform we tried was built for general sales teams or residential mortgage brokers. We spent hours adapting software that should have worked for us out of the box.</p>
           <p>So we built one. Not a generic CRM with bolt ons, but a purpose built tool designed around how commercial finance brokers actually work, from DIP stages and lender workflows to Companies House lookups and commission tracking.</p>
@@ -936,7 +918,6 @@
       <span id="early-access" aria-hidden="true"></span>
       <div class="container">
         <div class="cta-inner">
-          <div class="section-label">Book a Demo</div>
           <h2 id="cta-heading">See Nexus<br /><em>in action.</em></h2>
           <p>Pick a time that suits you in our diary and answer a few quick questions so we can tailor the call. We will show you Nexus, then set your firm up, import your clients and get your team trained.</p>
           <a href="https://diarypath.tech/book/p3-technologies/p3-demo" class="btn-primary btn-lg" style="display:inline-block; margin-bottom:20px;">Book a Demo</a>
