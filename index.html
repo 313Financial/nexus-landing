@@ -2,42 +2,31 @@
 <html lang="en-GB">
 <head>
   <!-- ═══════════════════════════════════════════════════════
-       NEXUS CRM — nexus-crm.co.uk
+       NEXUS CRM, www.nexus-crm.co.uk
        Built for commercial finance brokers
        SEO-optimised by design
   ═══════════════════════════════════════════════════════ -->
   <meta charset="UTF-8" />
   <script>
-    /* Follow the device's light/dark setting until the visitor picks one with the toggle */
+    /* Dark by default. Light only if the visitor has chosen it with the toggle. */
     (function () {
       try {
-        var mq = window.matchMedia('(prefers-color-scheme: light)');
-        var apply = function () {
-          if (localStorage.getItem('nexus-theme')) return;
-          if (mq.matches) document.documentElement.setAttribute('data-theme', 'light');
-          else document.documentElement.removeAttribute('data-theme');
-          if (typeof updateThemeIcons === 'function') updateThemeIcons(mq.matches ? 'light' : 'dark');
-          if (typeof updateToggleIcon === 'function') updateToggleIcon();
-        };
-        apply();
-        window.addEventListener('DOMContentLoaded', apply);
-        if (mq.addEventListener) mq.addEventListener('change', apply);
+        if (localStorage.getItem('nexus-theme') === 'light') document.documentElement.setAttribute('data-theme', 'light');
       } catch (e) {}
     })();
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge"h />
   <title>Nexus CRM | CRM Software Built for Commercial Finance Brokers | UK</title>
   <meta name="description" content="The CRM built for UK commercial finance brokers. BTL, bridging, development finance and business loans, with accounts and EBITDA reading, e-signatures, Red Flag checks and invoicing built in." />
   <meta name="keywords" content="commercial finance CRM, broker CRM software, BTL mortgage CRM, bridging loan CRM, development finance software, HMO broker software, commercial mortgage software UK, broker pipeline management, business loan broker software, EBITDA calculator for brokers, broker e-signature, Red Flag Alert CRM, broker invoicing software" />
   <meta name="author" content="Nexus CRM" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
-  <link rel="canonical" href="https://nexus-crm.co.uk/" />
+  <link rel="canonical" href="https://www.nexus-crm.co.uk/" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://nexus-crm.co.uk/" />
+  <meta property="og:url" content="https://www.nexus-crm.co.uk/" />
   <meta property="og:title" content="Nexus CRM | Built for Commercial Finance Brokers" />
   <meta property="og:description" content="The only CRM that speaks commercial finance. Manage your pipeline, automate your admin, and grow your brokerage, built by a broker who understood the problem." />
-  <meta property="og:image" content="https://nexus-crm.co.uk/og-image.png" />
+  <meta property="og:image" content="https://www.nexus-crm.co.uk/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Nexus CRM dashboard for commercial finance brokers" />
@@ -47,7 +36,7 @@
   <meta name="twitter:site" content="@nexuscrm" />
   <meta name="twitter:title" content="Nexus CRM | Built for Commercial Finance Brokers" />
   <meta name="twitter:description" content="The only CRM that speaks commercial finance. Pipeline, business loans with EBITDA, e-signatures, Red Flag checks and invoicing, built by a broker." />
-  <meta name="twitter:image" content="https://nexus-crm.co.uk/og-image.png" />
+  <meta name="twitter:image" content="https://www.nexus-crm.co.uk/og-image.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -56,7 +45,7 @@
     "applicationCategory": "BusinessApplication",
     "applicationSubCategory": "CRM Software",
     "operatingSystem": "Web",
-    "url": "https://nexus-crm.co.uk",
+    "url": "https://www.nexus-crm.co.uk",
     "description": "CRM software built specifically for commercial finance brokers in the UK. Manage BTL, bridging, development finance, commercial and business loan pipelines, with accounts and EBITDA reading, NexusSign e-signatures, Red Flag Alert checks, invoicing and Companies House integration built in.",
     "offers": {
       "@type": "AggregateOffer",
@@ -71,10 +60,10 @@
       "Bridging loan pipeline",
       "Development finance management",
       "HMO portfolio tracking",
-      "Automated client intake",
+      "Duplicate client check",
       "Companies House integration",
       "Twenty7Tec integration",
-      "Multi-adviser role management",
+      "Multi adviser role management",
       "Master broker dashboard",
       "Stripe invoicing and payments",
       "Business loan pipeline",
@@ -83,7 +72,7 @@
       "Red Flag Alert company checks",
       "Branded PDF invoices from the case"
     ],
-    "screenshot": "https://nexus-crm.co.uk/screenshot.png"
+    "screenshot": "https://www.nexus-crm.co.uk/og-image.png"
   }
   </script>
   <script type="application/ld+json">
@@ -93,20 +82,13 @@
     "name": "P3 Technologies Ltd",
     "legalName": "P3 Technologies Ltd",
     "alternateName": "Nexus CRM",
-    "url": "https://nexus-crm.co.uk",
-    "logo": "https://nexus-crm.co.uk/logo.png",
+    "url": "https://www.nexus-crm.co.uk",
+    "logo": "https://www.nexus-crm.co.uk/apple-touch-icon.png",
     "contactPoint": {
       "@type": "ContactPoint",
       "contactType": "sales",
       "email": "hello@nexus-crm.co.uk",
       "availableLanguage": "English"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "107a High Street, Carrville",
-      "addressLocality": "Durham",
-      "postalCode": "DH1 1BQ",
-      "addressCountry": "GB"
     },
     "areaServed": "GB",
     "description": "CRM software built for commercial finance brokers in the UK"
@@ -146,7 +128,7 @@
         "name": "Does it connect to Companies House?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. When a client submits their limited company name, Nexus CRM automatically pulls their registered address, company number, incorporation date, directors, SIC code and company status from Companies House, no manual data entry needed."
+          "text": "Yes. Add a limited company client and Nexus CRM pulls their registered address, company number, incorporation date, directors, SIC code and company status from Companies House automatically."
         }
       },
       {
@@ -154,7 +136,7 @@
         "name": "How much does Nexus CRM cost?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Nexus CRM starts at £49/month for solo brokers, £199/month for teams of up to 5 advisers, and POA for network licence with customisable branding options. Optional extras: NexusSign electronic signatures at £4.99/month, RenewPath renewal outreach at £13.99/month per adviser, and Portfolio Buddy from £8.99/month or £99/year."
+          "text": "Nexus CRM is £49 per user a month for up to 4 users, £199 a month for teams of up to 5 users, and POA for network licence with customisable branding options. Optional extras: NexusSign electronic signatures at £4.99/month, RenewPath renewal outreach at £13.99/month per adviser, and Portfolio Buddy from £8.99/month or £99/year."
         }
       }
     ]
@@ -165,13 +147,12 @@
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nexus-crm.co.uk/" }
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.nexus-crm.co.uk/" }
     ]
   }
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <meta name="theme-color" content="#0d0e11" />
   <meta name="msapplication-TileColor" content="#0d0e11" />
@@ -187,7 +168,7 @@
       --gold-d: rgba(200,169,110,0.08);
       --text:   #e6e4de;
       --text2:  #a8a49c;
-      --muted:  #525666;
+      --muted:  #8b8f9d;
       --ok:     #52a37a;
       --info:   #4f87c0;
       --r:      6px;
@@ -256,10 +237,6 @@
     }
     .nav-inner { max-width: var(--max); margin: 0 auto; display: flex; align-items: center; height: 60px; gap: 32px; }
     .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-    .nav-diamond { width: 28px; height: 28px; border: 1.5px solid var(--gold); border-radius: 5px; transform: rotate(45deg) scale(0.72); display: flex; align-items: center; justify-content: center; }
-    .nav-diamond-inner { width: 10px; height: 10px; background: var(--gold); border-radius: 2px; }
-    .nav-logo-text { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 600; color: var(--text); }
-    .nav-logo-text span { color: var(--gold); }
     .nav-links { display: flex; gap: 28px; flex: 1; }
     .nav-links a { font-size: 13px; color: var(--muted); font-weight: 500; transition: color .15s; }
     .nav-links a:hover { color: var(--text); }
@@ -272,7 +249,6 @@
     .btn-primary:hover { background: var(--gold2); color: var(--bg); }
     .btn-lg { font-size: 15px; padding: 13px 28px; border-radius: var(--r2); }
     .hero { padding: 100px 0 80px; text-align: center; }
-    @keyframes pip { 0%,100%{opacity:1;} 50%{opacity:.2;} }
     h1 {
       font-family: 'Cormorant Garamond', serif;
       font-size: clamp(40px, 6.5vw, 76px);
@@ -306,32 +282,13 @@
     .preview-bar { height: 36px; background: var(--bg3); border-bottom: 1px solid var(--border); display: flex; align-items: center; padding: 0 14px; gap: 7px; }
     .preview-dot { width: 11px; height: 11px; border-radius: 50%; }
     .preview-url { margin-left: 10px; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--muted); }
-    .preview-body { padding: 20px; display: grid; grid-template-columns: 140px 1fr; gap: 14px; min-height: 320px; }
-    .preview-sidebar { background: var(--bg3); border-radius: 6px; padding: 12px; }
-    .preview-logo-row { display: flex; align-items: center; gap: 7px; margin-bottom: 16px; }
-    .p-logo-sq { width: 20px; height: 20px; border: 1px solid var(--gold); border-radius: 4px; }
-    .p-logo-text { font-family: 'Cormorant Garamond', serif; font-size: 12px; color: var(--gold); }
-    .p-nav-item { height: 26px; background: var(--border); border-radius: 4px; margin-bottom: 5px; opacity: .4; }
-    .p-nav-item.active { background: var(--gold-d); border: 1px solid rgba(200,169,110,.2); opacity: 1; }
-    .preview-main { display: flex; flex-direction: column; gap: 12px; }
-    .p-stats { display: grid; grid-template-columns: repeat(4,1fr); gap: 8px; }
-    .p-stat { background: var(--bg3); border: 1px solid var(--border); border-radius: 5px; padding: 10px; }
-    .p-stat-label { height: 6px; width: 60%; background: var(--border); border-radius: 3px; margin-bottom: 8px; }
-    .p-stat-val { height: 18px; width: 40%; border-radius: 3px; }
-    .p-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-    .p-card { background: var(--bg3); border: 1px solid var(--border); border-radius: 5px; padding: 10px; }
-    .p-card-title { height: 6px; width: 50%; background: var(--gold); opacity: .4; border-radius: 3px; margin-bottom: 10px; }
-    .p-line { height: 5px; background: var(--border); border-radius: 3px; margin-bottom: 5px; }
-    .p-line:last-child { width: 70%; }
     .preview-glow { position: absolute; bottom: -60px; left: 50%; transform: translateX(-50%); width: 60%; height: 120px; background: radial-gradient(ellipse, rgba(200,169,110,0.12) 0%, transparent 70%); pointer-events: none; }
     .logos-section { padding: 40px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); margin-bottom: 80px; }
-    .logos-label { margin-bottom: 24px; }
-    .plain-label { text-align: center; font-family: 'Outfit', sans-serif; font-size: 14px; font-weight: 400; color: var(--muted); letter-spacing: 0; text-transform: none; margin: 0 0 20px; }
+    .logos-label { text-align: center; font-size: 14px; color: var(--text2); margin-bottom: 24px; }
     .logos-row { display: flex; align-items: center; justify-content: center; gap: 48px; flex-wrap: wrap; }
-    .logo-pill { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--muted); opacity: .6; letter-spacing: 1px; }
-    .section-label { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--gold); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 12px; }
+    .logo-pill { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing: 1px; }
     h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(32px, 4vw, 52px); font-weight: 600; line-height: 1.1; letter-spacing: -.3px; margin-bottom: 18px; }
-    h2 em { font-style: normal; color: inherit; }
+    h2 em { font-style: italic; color: var(--gold); }
     h3 { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 500; margin-bottom: 8px; }
     .section-sub { font-size: 16px; color: var(--text2); max-width: 560px; line-height: 1.7; margin-bottom: 52px; font-weight: 300; }
     .problem { padding: 80px 0; }
@@ -339,9 +296,6 @@
     .problem-card { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--r2); padding: 24px; }
     .problem-card.bad { border-left: 3px solid #c45c5c; }
     .problem-card.good { border-left: 3px solid var(--ok); }
-    .problem-card-label { font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 12px; }
-    .problem-card.bad .problem-card-label { color: #c45c5c; }
-    .problem-card.good .problem-card-label { color: var(--ok); }
     .problem-item { display: flex; align-items: flex-start; gap: 10px; font-size: 13px; color: var(--text2); margin-bottom: 10px; line-height: 1.5; }
     .problem-item:last-child { margin-bottom: 0; }
     .p-icon { width: 16px; height: 16px; border-radius: 50%; flex-shrink: 0; margin-top: 2px; display: flex; align-items: center; justify-content: center; font-size: 9px; font-weight: 700; }
@@ -355,32 +309,32 @@
     .feature-icon svg { width: 18px; height: 18px; stroke: var(--gold); fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
     .feature-title { font-size: 15px; font-weight: 600; margin-bottom: 8px; }
     .feature-body { font-size: 13px; color: var(--text2); line-height: 1.65; }
-    .feature-tag { display: inline-block; font-family: 'IBM Plex Mono', monospace; font-size: 9px; padding: 2px 7px; border-radius: 3px; background: var(--gold-d); color: var(--gold); margin-top: 12px; letter-spacing: .5px; }
+    .feature-tag { display: inline-block; font-family: 'IBM Plex Mono', monospace; font-size: 11px; padding: 2px 7px; border-radius: 3px; background: var(--gold-d); color: var(--gold); margin-top: 12px; letter-spacing: .5px; }
     .loan-types { padding: 60px 0; background: var(--bg2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
     .loan-grid { display: grid; grid-template-columns: repeat(7,1fr); gap: 12px; }
     .loan-card { background: var(--bg); border: 1px solid var(--border); border-radius: var(--r); padding: 16px; text-align: center; transition: border-color .15s; }
     .loan-card:hover { border-color: rgba(200,169,110,.3); }
     .loan-name { font-size: 12px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
-    .loan-desc { font-size: 10px; color: var(--muted); font-family: 'IBM Plex Mono', monospace; }
+    .loan-desc { font-size: 12px; color: var(--muted); font-family: 'IBM Plex Mono', monospace; }
     .how { padding: 80px 0; }
     .steps { display: grid; grid-template-columns: repeat(4,1fr); gap: 0; position: relative; }
     .steps::before { content: ''; position: absolute; top: 24px; left: 12%; right: 12%; height: 1px; background: linear-gradient(90deg, transparent, var(--border) 20%, var(--border) 80%, transparent); }
     .step { text-align: center; padding: 0 16px; }
     .step-num { width: 48px; height: 48px; border: 1px solid var(--border); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 500; color: var(--gold); background: var(--bg); position: relative; z-index: 1; }
     .step-title { font-size: 14px; font-weight: 600; margin-bottom: 6px; }
-    .step-body { font-size: 12px; color: var(--muted); line-height: 1.6; }
+    .step-body { font-size: 13px; color: var(--text2); line-height: 1.6; }
     .integrations { padding: 80px 0; }
     .int-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
     .int-card { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--r2); padding: 20px 24px; display: flex; align-items: center; gap: 14px; }
     .int-icon { width: 36px; height: 36px; background: var(--bg3); border: 1px solid var(--border); border-radius: var(--r); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-family: 'Cormorant Garamond', serif; font-size: 14px; font-weight: 600; color: var(--gold); }
     .int-name { font-size: 13px; font-weight: 600; margin-bottom: 2px; }
-    .int-desc { font-size: 11px; color: var(--muted); }
+    .int-desc { font-size: 12px; color: var(--muted); }
     .pricing { padding: 80px 0; }
     .pricing-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; max-width: 880px; margin: 0 auto; }
     .price-card { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--r2); padding: 28px; position: relative; }
     .price-card.featured { border-color: rgba(200,169,110,.4); background: linear-gradient(135deg, var(--bg2) 0%, rgba(200,169,110,.04) 100%); }
-    .price-card.featured::before { content: 'Most Popular'; position: absolute; top: -1px; left: 50%; transform: translateX(-50%); background: var(--gold); color: var(--bg); font-family: 'IBM Plex Mono', monospace; font-size: 9px; font-weight: 600; padding: 3px 12px; border-radius: 0 0 6px 6px; letter-spacing: 1px; text-transform: uppercase; }
-    .price-name { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--muted); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 12px; }
+    .price-card.featured::before { content: 'Best value'; white-space: nowrap; position: absolute; top: -1px; left: 50%; transform: translateX(-50%); background: var(--gold); color: var(--bg); font-family: 'IBM Plex Mono', monospace; font-size: 9px; font-weight: 600; padding: 3px 12px; border-radius: 0 0 6px 6px; letter-spacing: 1px; text-transform: uppercase; }
+    .price-name { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 600; color: var(--text); margin-bottom: 10px; line-height: 1.1; }
     .price-amount { font-family: 'Cormorant Garamond', serif; font-size: 44px; font-weight: 600; color: var(--text); line-height: 1; margin-bottom: 4px; }
     .price-amount span { font-size: 18px; vertical-align: top; margin-top: 8px; display: inline-block; color: var(--muted); font-family: 'Outfit', sans-serif; font-weight: 400; }
     .price-period { font-size: 12px; color: var(--muted); margin-bottom: 20px; }
@@ -389,7 +343,7 @@
     .price-feature { display: flex; align-items: flex-start; gap: 8px; font-size: 12px; color: var(--text2); margin-bottom: 8px; }
     .pf-check { width: 14px; height: 14px; border-radius: 50%; background: rgba(82,163,122,.15); color: var(--ok); display: flex; align-items: center; justify-content: center; font-size: 8px; flex-shrink: 0; margin-top: 1px; }
     .extras { max-width: 880px; margin: 40px auto 0; }
-    .extras-title { font-family: 'IBM Plex Mono', monospace; font-size: 10px; font-weight: 500; color: var(--muted); letter-spacing: 1.5px; text-transform: uppercase; text-align: center; margin: 0 0 16px; }
+    .extras-title { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600; color: var(--text); text-align: center; margin: 0 0 18px; }
     .extras-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
     .extra-card { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--r2); padding: 20px 22px; }
     .extra-top { display: flex; flex-direction: column; gap: 4px; margin-bottom: 8px; }
@@ -398,14 +352,6 @@
     .extra-price small { font-family: 'Outfit', sans-serif; font-size: 11px; font-weight: 400; color: var(--muted); }
     .extra-desc { font-size: 12px; color: var(--text2); line-height: 1.5; margin: 0; }
     .extras-note { font-size: 11px; color: var(--muted); text-align: center; margin: 16px 0 0; }
-    .testimonials { padding: 80px 0; }
-    .test-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
-    .test-card { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--r2); padding: 24px; }
-    .test-stars { display: flex; gap: 3px; margin-bottom: 14px; }
-    .test-star { width: 12px; height: 12px; background: var(--gold); border-radius: 50%; opacity: .8; }
-    .test-quote { font-size: 13px; color: var(--text2); line-height: 1.7; margin-bottom: 16px; font-style: italic; }
-    .test-author { font-size: 12px; font-weight: 600; color: var(--text); }
-    .test-role { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--muted); margin-top: 2px; }
     .faq { padding: 80px 0; }
     .faq-list { max-width: 700px; margin: 0 auto; }
     .faq-item { border-bottom: 1px solid var(--border); }
@@ -419,20 +365,12 @@
     .cta-inner { max-width: 600px; margin: 0 auto; }
     .cta-inner h2 { margin-bottom: 16px; }
     .cta-inner p { font-size: 15px; color: var(--text2); margin-bottom: 36px; }
-    .cta-form { display: flex; gap: 10px; max-width: 440px; margin: 0 auto 20px; }
-    .cta-input { flex: 1; background: var(--bg2); border: 1px solid var(--border); color: var(--text); font-family: 'Outfit', sans-serif; font-size: 14px; padding: 12px 16px; border-radius: var(--r); outline: none; transition: border-color .15s; }
-    .cta-input:focus { border-color: var(--gold); }
-    .cta-input::placeholder { color: var(--muted); }
     .cta-note { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--muted); letter-spacing: .5px; }
     .cta-msg { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--ok); margin-top: 12px; min-height: 18px; }
     footer { border-top: 1px solid var(--border); padding: 40px 0; }
     .footer-inner { display: grid; grid-template-columns: 1.4fr auto auto auto; gap: 48px; align-items: start; }
     .footer-brand { }
     .footer-logo { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
-    .footer-diamond { width: 28px; height: 28px; border: 1.5px solid var(--gold); border-radius: 5px; transform: rotate(45deg) scale(0.72); display: flex; align-items: center; justify-content: center; }
-    .footer-diamond-inner { width: 10px; height: 10px; background: var(--gold); border-radius: 2px; }
-    .footer-logo-text { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 600; color: var(--text); letter-spacing: 0.3px; }
-    .footer-logo-text span { color: var(--gold); }
     .footer-tagline { font-size: 13px; color: var(--text2); max-width: 260px; line-height: 1.6; }
     .footer-col h4 { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--text2); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 14px; }
     .footer-col a { display: block; font-size: 13px; color: var(--text2); margin-bottom: 8px; transition: color .12s; }
@@ -455,28 +393,18 @@
     .cookie-inner { max-width: var(--max); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
     .cookie-inner p { font-size: 13px; color: var(--text2); margin: 0; flex: 1; min-width: 280px; line-height: 1.5; }
     .cookie-btns { display: flex; gap: 8px; }
-    .consent-row { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px; font-size: 12px; color: var(--text2); line-height: 1.5; }
-    .consent-row input[type="checkbox"] { accent-color: var(--gold); margin-top: 2px; }
-    .consent-row a { color: var(--gold); text-decoration: underline; }
     .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
     @media (max-width: 768px) {
       .container { padding: 0 20px; }
       .nav-links { display: none; }
       h1 { font-size: 36px; }
-      .problem-grid, .features-grid, .pricing-grid, .test-grid, .int-grid, .extras-grid { grid-template-columns: 1fr; }
+      .problem-grid, .features-grid, .pricing-grid, .int-grid, .extras-grid { grid-template-columns: 1fr; }
       .loan-grid { grid-template-columns: repeat(3,1fr); }
       .steps { grid-template-columns: repeat(2,1fr); gap: 24px; }
       .steps::before { display: none; }
       .footer-inner { grid-template-columns: 1fr; gap: 28px; }
-      .preview-body { grid-template-columns: 1fr; }
-      .preview-sidebar { display: none; }
-      .cta-form { flex-direction: column; }
     }
-  </style>
-  <link rel="icon" href="/favicon.ico" sizes="32x32" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <style>
+
     /* New Nexus CRM logo (Oct 2026) and phone header fixes */
     .nav-logo .brand-logo { height: 34px; width: auto; display: block; }
     .footer-logo .brand-logo { height: 52px; width: auto; display: block; }
@@ -491,11 +419,9 @@
       .nav-signin { padding: 6px 6px; font-size: 11px; }
       nav .btn-primary { padding: 7px 12px; font-size: 12px; }
     }
-  </style>
-  <style>
+
     /* 27 Oct revisions: header, comparison cards, product type alignment */
     .problem-card { padding: 30px 30px 26px; }
-    .problem-card-label { font-size: 10px; margin-bottom: 6px; }
     .problem-card-title { font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600; color: var(--text); margin-bottom: 20px; line-height: 1.2; }
     .problem-item { font-size: 14px; margin-bottom: 14px; }
     .problem-card.good { background: linear-gradient(180deg, rgba(82,163,122,.06), transparent 60%), var(--bg2); }
@@ -507,8 +433,7 @@
     @media (max-width: 768px) {
       .loan-grid { gap: 10px; }
     }
-  </style>
-  <style>
+
     /* Header (27 Oct): full logo on desktop, short logo on phones, proper Sign In button */
     .nav-inner { height: 76px; }
     .nav-logo .logo-full { height: 52px; width: auto; display: block; }
@@ -531,7 +456,133 @@
       .nav-logo .logo-short { height: 19px; }
       nav { padding: 0 10px !important; }
     }
+    /* ===== 7 Dec 2026 upgrade ===== */
+    /* Product type heading and features grid heading */
+    .loan-heading { font-family: 'Outfit', sans-serif; font-size: 14px; font-weight: 500; color: var(--text2); text-align: center; margin: 0 0 20px; }
+    .grid-heading { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 600; color: var(--text); margin: 24px 0 24px; }
+    .feature-card { padding: 22px; }
+
+    /* Screenshot slots: a real screenshot in /screens/ replaces the built in mock automatically */
+    .shot { width: 100%; height: auto; display: block; }
+    .shot + .mock-app, .shot + .mock-panel { display: none; }
+
+    /* Hero mock of the pipeline board */
+    .mock-app { display: grid; grid-template-columns: 150px 1fr; gap: 14px; padding: 18px; min-height: 340px; text-align: left; }
+    .mk-side { background: var(--bg3); border: 1px solid var(--border); border-radius: 6px; padding: 12px 10px; }
+    .mk-brand { display: flex; align-items: center; gap: 8px; font-family: 'Cormorant Garamond', serif; font-size: 15px; font-weight: 600; color: var(--gold); margin: 2px 4px 14px; }
+    .mk-mark { width: 12px; height: 12px; border: 1.5px solid var(--gold); border-radius: 2px; transform: rotate(45deg); flex: none; }
+    .mk-nav { font-size: 12px; color: var(--text2); padding: 7px 8px; border-radius: 4px; margin-bottom: 2px; }
+    .mk-nav.active { background: var(--gold-d); color: var(--gold); border: 1px solid rgba(200,169,110,.2); }
+    .mk-main { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+    .mk-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .mk-stat { background: var(--bg3); border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; }
+    .mk-stat span { display: block; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--muted); margin-bottom: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .mk-stat b { font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600; color: var(--gold); line-height: 1; }
+    .c-ok { color: var(--ok) !important; } .c-info { color: var(--info) !important; } .c-lav { color: #8b6fd4 !important; }
+    .mk-board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+    .mk-col { background: var(--bg3); border: 1px solid var(--border); border-radius: 6px; padding: 8px; display: flex; flex-direction: column; gap: 6px; }
+    .mk-col-head { display: flex; justify-content: space-between; align-items: baseline; font-size: 11px; font-weight: 600; color: var(--text); padding: 2px 2px 4px; }
+    .mk-col-head b { font-family: 'IBM Plex Mono', monospace; font-size: 10px; font-weight: 400; color: var(--muted); }
+    .mk-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 5px; padding: 8px; }
+    .mk-card-name { font-size: 11px; font-weight: 500; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 6px; }
+    .mk-card-row { display: flex; justify-content: space-between; align-items: center; gap: 4px; }
+    .mk-chip { font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: var(--gold); background: var(--gold-d); padding: 1px 5px; border-radius: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .mk-amt { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--text2); white-space: nowrap; }
+
+    /* Feature spotlights */
+    .spotlights { display: flex; flex-direction: column; gap: 72px; margin: 8px 0 80px; }
+    .spot { display: grid; grid-template-columns: 1fr 1.15fr; gap: 56px; align-items: center; }
+    .spot.flip .spot-text { order: 2; }
+    .spot-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(26px, 3vw, 34px); font-weight: 600; line-height: 1.15; color: var(--text); margin: 0 0 14px; }
+    .spot-body { font-size: 15px; color: var(--text2); line-height: 1.7; margin-bottom: 18px; }
+    .spot-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .spot-list li { position: relative; padding-left: 22px; font-size: 14px; color: var(--text); }
+    .spot-list li::before { content: ''; position: absolute; left: 0; top: 7px; width: 10px; height: 6px; border-left: 1.75px solid var(--ok); border-bottom: 1.75px solid var(--ok); transform: rotate(-45deg); }
+    .spot-frame { background: var(--bg2); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,.35); }
+    [data-theme="light"] .spot-frame, [data-theme="light"] .preview-wrap { box-shadow: 0 30px 70px rgba(40,30,10,.12); }
+    .mock-panel { padding: 22px; min-height: 280px; display: flex; flex-direction: column; gap: 14px; justify-content: center; }
+    .mk-drop { display: flex; justify-content: space-between; align-items: center; border: 1px dashed rgba(200,169,110,.45); background: var(--gold-d); border-radius: 8px; padding: 12px 14px; }
+    .mk-file { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--text); }
+    .mk-ok { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--ok); background: rgba(82,163,122,.12); padding: 2px 8px; border-radius: 10px; }
+    .mk-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .mk-table th { font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 400; color: var(--muted); text-align: right; padding: 6px 8px; border-bottom: 1px solid var(--border); }
+    .mk-table td { padding: 8px; text-align: right; color: var(--text2); border-bottom: 1px solid var(--border); font-variant-numeric: tabular-nums; }
+    .mk-table td:first-child { text-align: left; color: var(--text); }
+    .mk-total td { color: var(--gold) !important; font-weight: 600; border-bottom: none; }
+    .mk-doc { background: var(--bg3); border: 1px solid var(--border); border-radius: 8px; padding: 14px; }
+    .mk-doc-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+    .mk-lines i { display: block; height: 6px; background: var(--border); border-radius: 3px; margin-bottom: 7px; }
+    .mk-lines i.short { width: 60%; }
+    .mk-sig { display: flex; justify-content: space-between; align-items: flex-end; border-top: 1px solid var(--border); margin-top: 12px; padding-top: 10px; font-size: 11px; color: var(--muted); }
+    .mk-sig em { font-family: 'Cormorant Garamond', serif; font-size: 24px; color: var(--text); }
+    .mk-timeline { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .mk-timeline li { display: flex; justify-content: space-between; font-size: 13px; color: var(--text2); padding-left: 18px; position: relative; }
+    .mk-timeline li::before { content: ''; position: absolute; left: 0; top: 6px; width: 8px; height: 8px; border-radius: 50%; background: var(--border); }
+    .mk-timeline li.done::before { background: var(--ok); }
+    .mk-timeline li.done b { color: var(--ok); }
+    .mk-timeline b { font-weight: 500; }
+    .mk-timeline span { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--muted); }
+    .mk-co { display: flex; justify-content: space-between; align-items: center; background: var(--bg3); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; }
+    .mk-co-name { font-size: 16px; font-weight: 600; color: var(--text); }
+    .mk-co-sub { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--muted); margin-top: 2px; }
+    .mk-rating { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: var(--gold); border: 1.5px solid var(--gold); border-radius: 50%; width: 66px; height: 66px; display: flex; align-items: center; justify-content: center; flex: none; }
+    .mk-checks { list-style: none; display: flex; flex-direction: column; }
+    .mk-checks li { display: flex; justify-content: space-between; font-size: 13px; color: var(--text2); padding: 9px 2px; border-bottom: 1px solid var(--border); }
+    .mk-checks li:last-child { border-bottom: none; }
+    .mk-checks b { font-weight: 500; color: var(--text); }
+    .mk-inv { background: var(--bg3); border: 1px solid var(--border); border-radius: 8px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+    .mk-inv-head { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 4px; }
+    .mk-inv-logo { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--muted); border: 1px dashed var(--border); border-radius: 4px; padding: 8px 12px; }
+    .mk-inv-no { text-align: right; }
+    .mk-inv-no b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 22px; color: var(--text); line-height: 1; }
+    .mk-inv-no span { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--muted); }
+    .mk-inv-line, .mk-inv-total { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: var(--text2); padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+    .mk-inv-line b { font-weight: 500; color: var(--text); font-variant-numeric: tabular-nums; }
+    .mk-inv-total { border-bottom: none; color: var(--text); font-weight: 600; }
+    .mk-inv-total b { color: var(--gold); }
+    .mk-inv-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 11px; color: var(--muted); }
+    .mk-btn { background: var(--gold); color: var(--bg); font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: var(--r); white-space: nowrap; }
+
+    /* Mobile menu */
+    .nav-burger { display: none; background: none; border: 1px solid var(--border); border-radius: var(--r); width: 34px; height: 34px; align-items: center; justify-content: center; cursor: pointer; flex: none; padding: 0; }
+    .nav-burger svg { width: 18px; height: 18px; stroke: var(--text); fill: none; stroke-width: 1.75; stroke-linecap: round; }
+    .nav-links .mobile-only { display: none; }
+
+    /* Keyboard focus that is easy to see */
+    a:focus-visible, button:focus-visible, .faq-q:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+
+    @media (max-width: 900px) {
+      .spot, .spot.flip { grid-template-columns: 1fr; gap: 28px; }
+      .spot.flip .spot-text { order: 0; }
+      .mk-board { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .mk-board .mk-col:nth-child(n+4) { display: none; }
+    }
+    @media (max-width: 768px) {
+      .nav-burger { display: inline-flex; width: 30px; height: 30px; }
+      .nav-signin { display: none !important; }
+      .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--bg2); border-bottom: 1px solid var(--border); padding: 6px 20px 14px; box-shadow: 0 20px 40px rgba(0,0,0,.25); }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 13px 0; font-size: 15px; color: var(--text); border-bottom: 1px solid var(--border); }
+      .nav-links a:last-child { border-bottom: none; }
+      .nav-links .mobile-only { display: block; }
+      .mock-app { grid-template-columns: 1fr; padding: 12px; min-height: 0; }
+      .mk-side { display: none; }
+      .mk-stats { grid-template-columns: repeat(2, 1fr); }
+      .mk-board { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .mk-board .mk-col:nth-child(n+3) { display: none; }
+      .loan-grid { grid-template-columns: repeat(2, 1fr) !important; }
+      .loan-grid .loan-card:last-child { grid-column: 1 / -1; }
+      .steps { grid-template-columns: 1fr !important; }
+      .spotlights { gap: 56px; margin-bottom: 56px; }
+      .mock-panel { padding: 16px; min-height: 0; }
+      .grid-heading { font-size: 26px; }
+      .proof-divider { display: none; }
+      .hero-social-proof { gap: 8px 18px; }
+    }
   </style>
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 </head>
 <body>
   <div class="glow glow-1" aria-hidden="true"></div>
@@ -541,11 +592,12 @@
       <a href="/" class="nav-logo" aria-label="Nexus CRM home">
         <svg class="brand-logo logo-full" xmlns="http://www.w3.org/2000/svg" viewBox="286 201 1579 332" role="img" aria-label="Nexus CRM, Commercial Platform"><path style="fill:#c09862" d="M436 510C427 509 426 507 416 497C411 492 401 481 392 472C383 464 374 453 370 450C350 429 312 390 304 382C295 373 294 371 293 364C292 361 292 360 293 356C293 352 294 350 295 348C297 344 299 342 337 304C344 298 356 286 364 278C372 270 388 255 400 243C411 232 422 221 425 218C431 212 435 210 443 209C450 207 459 210 464 215C465 216 469 220 473 225C477 229 484 236 487 239C490 243 499 252 507 260C515 268 522 276 523 278C525 279 531 285 537 291C546 301 562 317 581 338C585 341 588 345 589 346C593 354 593 364 590 372C588 375 586 378 523 441C485 479 456 507 455 508C450 510 441 512 436 510ZM447 501C448 501 449 501 450 500C451 500 524 427 561 390C579 371 581 370 582 367C584 362 583 354 580 349C579 348 570 339 559 328C549 316 533 300 524 291C455 218 457 221 454 219C452 218 450 218 446 218C439 218 439 218 421 235C412 244 401 255 396 259C382 273 369 286 339 316C323 332 309 345 308 346C303 350 301 356 302 362C303 368 304 370 312 377C313 379 317 382 320 386C324 389 330 395 334 400C338 404 345 411 349 416C354 420 361 428 365 432C370 437 377 444 381 448C385 452 396 464 406 474C416 484 425 494 427 496C430 499 432 500 436 501C438 502 445 502 447 501ZM413 401C378 366 373 361 373 360C373 360 389 344 410 324C420 314 431 303 436 299C440 294 444 291 445 291C446 290 514 359 514 360C514 361 506 368 496 378C487 387 471 402 461 412C451 422 442 430 442 430C441 430 428 417 413 401Z"/><path style="fill:#c09862" d="M653 489C653 488 653 252 653 242L654 235L656 235L659 235L659 362L659 489L656 489C655 489 654 489 653 489ZM944 428C931 427 918 420 910 409C908 406 903 398 902 395C898 383 898 368 901 356C905 339 917 324 932 318C939 315 943 315 953 315C963 315 967 315 972 318C981 322 990 331 994 339C996 346 998 359 996 360C996 360 979 360 958 360C924 360 921 361 921 361C920 363 921 378 922 383C925 395 928 401 935 407C942 413 948 416 958 416C968 417 975 415 983 409C987 407 989 405 992 400C995 395 997 395 997 397C996 400 994 404 991 409C982 421 969 428 953 428C950 428 946 428 944 428ZM1146 428C1137 426 1130 422 1126 416C1124 413 1123 411 1122 407C1121 406 1121 394 1121 370C1121 342 1121 334 1120 332C1120 331 1118 329 1117 328C1115 326 1112 325 1107 325C1106 325 1106 325 1106 324C1106 323 1107 323 1115 321C1121 320 1129 318 1133 317C1137 316 1141 315 1141 315C1142 315 1142 320 1142 356C1142 401 1142 400 1145 406C1148 411 1151 414 1157 415C1160 416 1169 416 1173 415C1179 413 1185 409 1190 404L1192 402L1192 367L1192 333L1191 331C1189 328 1187 326 1183 325C1181 325 1179 324 1178 324C1177 324 1177 324 1177 323C1177 322 1178 322 1179 322C1182 321 1184 321 1199 318C1209 316 1212 316 1212 316C1212 316 1212 337 1212 362C1212 386 1213 407 1213 408C1213 412 1216 415 1218 416C1219 416 1221 417 1224 417C1227 417 1228 417 1228 418C1228 419 1227 419 1226 419C1225 420 1212 423 1203 425C1198 427 1194 428 1193 428C1192 428 1192 427 1192 418C1192 413 1192 408 1192 408C1191 408 1190 410 1189 411C1186 414 1177 421 1173 424C1166 427 1162 428 1155 428C1151 428 1147 428 1146 428ZM1258 428C1252 427 1246 425 1237 421L1233 419L1234 404C1234 389 1234 388 1235 388C1236 388 1236 389 1237 396C1239 403 1243 410 1249 416C1255 422 1262 425 1270 424C1274 424 1275 424 1279 422C1281 421 1283 420 1284 418C1291 410 1291 397 1283 389C1280 386 1278 385 1269 381C1252 374 1246 371 1242 365C1235 358 1233 350 1235 339C1237 328 1245 319 1258 316C1262 315 1264 315 1272 315C1279 315 1281 315 1285 316C1291 317 1299 320 1300 321L1302 322L1302 335C1302 346 1301 348 1301 349C1300 349 1299 348 1298 345C1296 337 1294 332 1288 327C1283 321 1277 318 1270 318C1262 318 1256 322 1253 328C1252 331 1252 332 1252 336C1252 340 1252 341 1253 344C1256 349 1261 353 1276 359C1284 363 1292 367 1295 370C1302 375 1306 382 1308 389C1310 407 1300 421 1282 427C1278 428 1277 428 1270 428C1265 428 1260 428 1258 428ZM875 426C873 424 869 418 857 404C853 399 848 394 847 393C846 391 844 389 842 386C832 373 825 365 820 359C817 355 813 350 810 348C808 345 804 339 800 335C791 325 789 321 775 305C769 297 763 290 762 289C762 288 761 288 760 288C760 288 760 310 760 340C760 383 760 394 761 399C761 405 762 409 764 412C765 414 769 418 772 420C774 421 780 422 784 423C787 423 788 424 787 425C787 425 782 426 758 426L729 426L729 424C729 423 729 423 733 423C735 422 739 421 740 421C746 419 750 413 753 404C754 401 754 399 754 341L754 281L752 278C750 274 743 266 739 264C738 264 735 263 733 262C730 262 729 262 729 261C729 260 729 260 729 260C729 259 737 259 751 259L772 259L774 261C775 263 789 280 798 290C801 294 809 304 816 312C823 321 830 330 832 332C834 335 839 341 843 346C847 351 853 358 857 362C862 369 872 381 874 383C874 384 875 384 875 384C875 384 875 364 875 334C875 291 875 284 874 281C873 274 868 267 863 265C860 264 853 262 851 262C849 262 848 261 849 260C850 259 854 259 877 259L905 259L905 260C905 262 905 262 901 262C890 264 885 269 882 280C882 282 882 302 882 355L881 428L879 428C877 428 877 428 875 426ZM995 425C994 424 995 423 997 423C998 423 1005 421 1007 419C1008 419 1010 417 1011 416C1014 414 1022 403 1029 394C1033 390 1036 385 1037 384C1041 379 1044 376 1044 375C1044 375 1042 372 1040 370C1036 365 1032 359 1019 339C1011 328 1009 326 1007 324C1004 322 999 320 998 320C996 320 995 319 995 318C995 318 995 317 997 317C999 317 1009 317 1020 317C1031 317 1042 317 1045 317C1050 318 1050 318 1050 319C1050 320 1050 320 1047 320C1041 321 1037 324 1037 328C1037 330 1038 331 1042 337C1048 347 1057 359 1057 359C1057 359 1059 357 1060 355C1062 353 1064 350 1065 348C1070 341 1075 334 1076 333C1078 329 1078 325 1075 323C1074 321 1070 320 1067 320C1065 320 1064 319 1065 318C1065 317 1070 317 1085 317L1105 317L1105 318C1105 319 1105 320 1104 320C1101 320 1098 321 1095 323C1091 324 1086 330 1080 338C1077 341 1074 346 1071 349C1069 352 1065 356 1063 359L1060 364L1062 367C1063 368 1066 372 1068 375C1070 377 1072 381 1074 382C1075 384 1076 387 1077 388C1078 389 1083 396 1088 403C1093 410 1098 417 1100 418C1102 420 1106 422 1110 423C1113 423 1115 424 1114 425C1113 425 1101 425 1085 425C1058 425 1058 425 1058 424C1058 423 1058 423 1061 423C1064 423 1067 421 1069 420C1071 418 1070 412 1065 406C1065 406 1062 401 1059 397C1053 388 1047 380 1046 380C1046 380 1045 381 1044 383C1043 384 1039 390 1035 394C1025 408 1024 411 1024 415C1023 419 1026 421 1032 423C1035 423 1036 424 1035 425C1035 425 1028 426 1015 426C1002 426 995 425 995 425ZM975 356C976 356 976 354 975 349C975 343 975 341 974 338C969 325 960 318 948 319C942 319 935 323 931 329C926 336 923 342 922 354L921 356L936 356C952 356 974 356 975 356Z"/><path style="fill:var(--text, #1b2124)" d="M1424 430C1410 429 1399 426 1388 421C1372 413 1361 402 1354 387C1346 372 1344 356 1346 339C1348 319 1355 303 1370 288C1376 281 1390 273 1401 269C1412 265 1423 263 1436 263C1449 263 1459 265 1470 268C1477 270 1486 274 1487 275C1488 275 1488 280 1488 296C1488 315 1488 316 1487 316C1486 317 1485 316 1484 315C1483 308 1481 303 1479 296C1476 290 1466 280 1460 275C1447 268 1429 267 1413 272C1395 279 1382 295 1375 319C1370 337 1371 361 1376 379C1386 409 1406 425 1434 425C1441 425 1447 424 1453 422C1467 417 1478 404 1483 387C1486 379 1486 378 1487 378C1488 378 1489 378 1489 379C1489 379 1489 386 1489 399L1489 419L1488 419C1484 422 1464 427 1453 429C1446 430 1431 431 1424 430ZM1739 428C1739 428 1734 418 1728 405C1722 393 1713 376 1709 368C1705 360 1700 348 1697 343C1695 338 1689 327 1685 318C1680 309 1676 301 1676 299L1674 296L1674 312C1674 321 1674 347 1673 368C1673 405 1673 409 1674 411C1677 420 1680 423 1690 424C1695 425 1695 425 1695 427L1695 428L1660 428C1622 429 1622 429 1616 425C1615 425 1612 423 1611 421C1607 416 1593 396 1572 364C1567 356 1566 355 1564 354C1561 353 1559 353 1551 352C1546 352 1544 352 1544 353C1543 353 1543 367 1543 383C1544 411 1544 413 1545 416C1546 422 1548 423 1557 424C1562 425 1562 425 1562 426C1562 427 1562 428 1561 428C1560 428 1551 429 1531 428C1514 428 1501 428 1500 428C1500 428 1500 427 1500 426C1500 425 1500 425 1505 424C1511 424 1515 421 1517 417C1518 415 1518 410 1518 349C1519 292 1518 283 1518 281C1516 275 1513 272 1506 271C1500 270 1500 270 1499 269C1499 266 1497 267 1539 266C1579 266 1580 266 1589 269C1598 271 1605 275 1611 281C1617 287 1620 293 1622 303C1623 312 1620 323 1613 330C1609 336 1602 341 1594 344C1591 345 1589 346 1588 346L1587 346L1589 349C1592 352 1597 360 1608 375C1632 410 1637 416 1642 420C1646 422 1648 423 1651 423C1658 423 1662 418 1664 408C1665 403 1666 365 1666 321L1666 285L1664 281C1662 275 1657 272 1649 271C1644 270 1644 270 1645 268L1645 267L1667 267C1679 267 1690 267 1690 267C1690 267 1693 273 1696 280C1699 287 1705 299 1709 308C1721 333 1725 341 1731 352C1742 376 1750 393 1751 393C1751 393 1756 383 1762 370C1789 316 1813 268 1814 267C1815 267 1816 266 1836 266C1857 266 1857 267 1858 268C1859 269 1858 270 1856 270C1853 270 1846 272 1844 273C1841 275 1839 277 1837 281C1836 284 1836 284 1836 302C1836 331 1838 405 1839 411C1840 420 1844 423 1853 424C1855 424 1857 425 1858 425C1859 426 1859 427 1858 428C1858 428 1849 428 1824 428L1791 428L1791 427C1791 425 1791 425 1794 425C1802 424 1803 423 1805 422C1810 420 1812 414 1812 406C1811 402 1811 374 1809 318C1809 306 1809 296 1809 296C1809 295 1809 295 1809 295C1809 295 1808 296 1807 298C1806 299 1801 311 1794 324C1781 352 1771 372 1765 384C1751 413 1743 428 1742 429C1741 429 1740 429 1739 428ZM1566 345C1576 344 1581 342 1586 337C1590 333 1592 329 1594 322C1598 305 1593 288 1583 279C1577 274 1572 272 1560 272C1550 272 1546 273 1545 275C1544 276 1544 276 1544 311L1544 345L1546 346C1551 346 1560 346 1566 345Z"/><path style="fill:var(--text2, #73797d)" d="M756 524C750 523 744 519 742 513C741 511 741 509 741 504C741 496 742 493 746 489C750 485 753 484 759 484C764 484 768 485 770 487C773 489 775 494 775 495C775 495 773 495 772 495C770 495 770 495 769 494C767 489 759 487 753 489C748 492 746 496 746 504C746 508 747 511 748 514C751 519 759 521 765 519C767 517 770 514 770 512C770 511 771 511 773 511L775 511L775 513C775 514 774 516 774 517C771 522 764 525 756 524ZM817 524C808 522 802 513 803 502C804 492 809 485 819 484C830 483 838 488 840 498C843 509 838 520 830 523C827 524 821 525 817 524ZM1139 524C1134 523 1129 519 1127 514C1126 510 1126 500 1127 496C1128 491 1133 486 1138 485C1142 484 1148 484 1151 485C1156 486 1160 491 1160 494C1160 495 1160 495 1158 495C1155 495 1155 495 1154 493C1151 487 1141 486 1136 492C1131 496 1130 507 1133 513C1136 519 1143 521 1149 519C1151 518 1153 516 1155 514C1156 511 1156 511 1158 512C1160 512 1160 512 1160 513C1160 515 1158 519 1156 521C1152 524 1145 525 1139 524ZM1679 524C1671 522 1666 515 1666 506C1665 496 1668 489 1676 486C1678 485 1679 484 1683 484C1689 484 1693 485 1696 487C1699 490 1700 490 1701 493C1703 497 1704 502 1704 507C1702 520 1692 527 1679 524ZM871 524L870 523L870 504C870 489 870 484 870 484C874 484 876 484 877 485C877 485 878 487 878 489C880 492 883 502 885 506C886 507 887 510 888 512C888 513 889 515 889 515C890 516 890 516 891 515C891 514 894 506 897 499L902 485L906 485L909 484L910 490C910 492 910 501 910 509L910 523L909 524C908 524 907 524 906 524L905 523L905 509C905 500 904 494 904 494C904 493 902 497 898 509C891 525 892 524 890 524C889 524 888 524 888 524C887 523 886 521 885 518C884 516 883 513 883 511C881 508 876 495 876 495C876 494 876 494 875 494C875 493 874 495 874 508C874 522 874 523 874 524C873 524 873 524 873 524C873 524 872 524 871 524ZM941 524C941 523 940 514 940 504C940 484 941 484 942 484C943 484 944 484 945 484L948 484L954 500C957 509 960 516 961 516C961 516 962 514 964 508C967 501 971 490 972 487L973 484L977 485L980 485L980 504C980 516 980 523 980 523C980 524 979 524 978 524L976 523L976 508C976 498 975 493 975 494C974 494 973 497 970 506C964 520 963 523 962 524C962 524 961 524 961 524C960 524 959 524 959 524C958 524 957 522 957 519C953 511 947 495 946 494C946 493 946 497 946 508L945 524L943 524C942 524 941 524 941 524ZM1012 523C1012 523 1012 514 1012 504L1012 485L1025 484C1032 484 1038 484 1038 484C1039 485 1039 485 1039 487L1039 488L1028 489L1017 489L1017 495L1017 501L1027 501L1037 501L1037 503L1037 505L1027 505C1021 505 1017 506 1017 506C1017 509 1017 518 1017 519C1017 519 1021 520 1029 520L1040 520L1040 522L1040 524L1028 524C1022 524 1016 524 1015 524C1013 524 1012 524 1012 523ZM1070 524L1068 523L1068 504L1068 485L1078 485C1089 484 1091 485 1094 486C1097 488 1098 491 1098 495C1098 499 1097 501 1095 503L1093 505L1094 506C1097 508 1098 511 1098 515C1098 519 1098 520 1099 521C1100 523 1100 524 1100 524C1100 524 1098 524 1097 524C1094 523 1093 522 1093 516C1092 507 1091 506 1081 507L1074 507L1074 515C1074 521 1073 523 1073 524C1073 524 1071 524 1070 524ZM1224 523C1224 523 1227 513 1229 508C1230 507 1231 505 1231 503C1232 501 1234 496 1235 493C1236 491 1238 488 1238 487C1238 485 1239 484 1242 485L1245 485L1248 494C1250 500 1253 507 1254 510C1258 519 1259 523 1259 523C1259 523 1258 523 1256 523L1254 523L1252 520C1252 517 1251 515 1250 514L1250 512L1242 512C1235 512 1234 513 1233 513C1232 514 1231 517 1230 521C1229 522 1229 523 1228 524C1227 524 1224 524 1224 523ZM1288 524L1286 523L1287 504L1287 485L1289 485L1292 485L1292 502L1292 519L1302 519L1312 520L1312 522C1312 523 1312 523 1312 523C1312 523 1307 524 1301 524C1295 524 1289 524 1288 524ZM1386 523C1385 523 1385 520 1385 504C1385 494 1385 486 1385 485C1386 484 1405 484 1408 485C1413 487 1415 491 1415 496C1415 499 1415 502 1413 504C1410 507 1408 508 1399 508L1391 508L1391 516C1391 520 1390 523 1390 523C1390 524 1387 524 1386 523ZM1445 524C1445 523 1444 519 1444 504L1444 484L1447 485L1450 485L1450 502L1450 519L1460 520L1471 520L1471 522L1471 524L1468 524C1466 524 1460 524 1455 524C1450 524 1445 524 1445 524ZM1496 524C1496 523 1496 520 1498 517C1499 514 1501 509 1502 506C1507 493 1510 486 1511 485C1511 485 1512 484 1514 484C1515 484 1517 485 1517 485C1517 485 1518 488 1519 491C1521 494 1523 500 1524 504C1526 508 1528 513 1529 516C1530 519 1531 522 1532 523C1532 523 1532 523 1531 524C1530 524 1527 524 1527 524C1526 523 1525 521 1524 518L1522 513L1520 513C1518 513 1515 513 1511 513C1505 512 1505 512 1503 518C1502 521 1501 523 1501 523C1500 524 1496 524 1496 524ZM1565 523C1565 523 1565 516 1565 506C1565 493 1565 490 1564 489C1564 489 1561 489 1558 489L1552 489L1552 487C1551 484 1551 484 1568 484C1581 484 1583 485 1583 485C1583 486 1583 488 1583 488C1583 489 1580 489 1577 489C1574 489 1571 489 1571 489C1570 489 1570 494 1570 507L1570 524L1568 524C1566 524 1565 524 1565 523ZM1612 523C1611 523 1611 517 1611 504L1611 485L1625 485L1639 484L1639 487L1639 489L1628 489C1621 489 1617 489 1617 489C1617 490 1617 493 1617 496L1617 502L1623 502C1626 502 1630 502 1632 502L1636 502L1636 504L1637 506L1627 506C1619 506 1617 506 1617 507C1617 507 1617 511 1617 515C1617 521 1617 523 1616 524C1615 524 1612 524 1612 523ZM1733 524C1733 523 1733 490 1733 485C1733 485 1735 484 1744 485C1755 485 1756 485 1758 486C1762 488 1764 491 1764 495C1764 499 1761 503 1758 504C1758 504 1759 505 1760 506C1762 509 1763 510 1763 515C1763 519 1764 520 1764 522C1766 524 1766 524 1763 524C1760 524 1760 524 1759 522C1758 521 1758 519 1758 515C1757 511 1757 510 1756 509C1755 508 1753 507 1752 507C1749 506 1739 506 1739 507C1738 507 1738 510 1738 516L1738 524L1736 524C1735 524 1733 524 1733 524ZM1795 523C1795 523 1795 514 1795 504L1795 485L1798 485L1802 485L1803 488C1804 489 1805 492 1805 493C1806 494 1807 498 1808 500C1810 503 1811 506 1811 507C1812 508 1813 510 1813 512C1814 514 1815 515 1815 515C1816 515 1817 513 1818 510C1819 507 1821 504 1821 502C1822 501 1823 498 1824 495C1825 493 1827 489 1827 488L1829 484L1832 485L1836 485L1836 504L1836 524L1834 524C1834 524 1832 524 1832 524L1830 523L1830 508C1830 499 1830 493 1830 494C1830 494 1828 499 1825 505C1821 515 1818 522 1817 523C1817 524 1814 524 1813 523C1812 523 1811 520 1810 517C1808 512 1802 498 1801 494C1800 494 1800 499 1800 508L1800 524L1797 524C1796 524 1795 524 1795 523ZM1190 504L1190 484L1193 485L1195 485L1195 504L1195 523L1193 523L1190 524L1190 504ZM827 519C830 518 833 515 834 512C835 510 835 509 835 504C835 498 834 495 832 492C829 489 823 487 818 489C814 490 811 493 809 497C808 501 808 507 809 511C811 518 819 522 827 519ZM1690 519C1693 517 1695 516 1697 512C1698 510 1698 509 1698 504C1698 498 1698 498 1696 495C1693 488 1685 486 1678 490C1669 495 1668 511 1676 517C1680 520 1686 521 1690 519ZM1248 508C1248 507 1242 492 1241 492C1241 492 1240 494 1239 496C1238 499 1237 502 1236 504C1236 506 1235 507 1235 508C1235 508 1236 508 1241 508C1245 508 1248 508 1248 508ZM1520 508C1520 507 1514 491 1514 491C1513 491 1513 491 1513 492C1513 492 1512 494 1512 494C1509 502 1507 508 1507 508C1507 508 1510 508 1514 508C1518 508 1520 508 1520 508ZM1406 503C1407 502 1408 501 1409 501C1410 499 1410 498 1410 496C1410 492 1409 491 1407 490C1406 489 1403 489 1398 489L1391 489L1391 493C1390 495 1391 498 1391 500L1391 504L1398 504C1402 504 1405 503 1406 503ZM1753 502C1754 502 1756 501 1756 500C1758 498 1758 498 1758 496C1758 493 1757 491 1755 490C1753 489 1739 488 1739 489C1738 490 1738 501 1739 502C1739 503 1750 503 1753 502ZM1089 501C1092 500 1093 498 1093 495C1093 493 1093 492 1092 491C1090 489 1087 488 1080 489L1074 489L1074 494C1074 498 1074 501 1074 501C1074 502 1075 502 1081 502C1086 502 1088 502 1089 501Z"/></svg><svg class="brand-logo logo-short" xmlns="http://www.w3.org/2000/svg" viewBox="286 201 1579 317" role="img" aria-label="Nexus CRM"><path style="fill:#c09862" d="M436 510C427 509 426 507 416 497C411 492 401 481 392 472C383 464 374 453 370 450C350 429 312 390 304 382C295 373 294 371 293 364C292 361 292 360 293 356C293 352 294 350 295 348C297 344 299 342 337 304C344 298 356 286 364 278C372 270 388 255 400 243C411 232 422 221 425 218C431 212 435 210 443 209C450 207 459 210 464 215C465 216 469 220 473 225C477 229 484 236 487 239C490 243 499 252 507 260C515 268 522 276 523 278C525 279 531 285 537 291C546 301 562 317 581 338C585 341 588 345 589 346C593 354 593 364 590 372C588 375 586 378 523 441C485 479 456 507 455 508C450 510 441 512 436 510ZM447 501C448 501 449 501 450 500C451 500 524 427 561 390C579 371 581 370 582 367C584 362 583 354 580 349C579 348 570 339 559 328C549 316 533 300 524 291C455 218 457 221 454 219C452 218 450 218 446 218C439 218 439 218 421 235C412 244 401 255 396 259C382 273 369 286 339 316C323 332 309 345 308 346C303 350 301 356 302 362C303 368 304 370 312 377C313 379 317 382 320 386C324 389 330 395 334 400C338 404 345 411 349 416C354 420 361 428 365 432C370 437 377 444 381 448C385 452 396 464 406 474C416 484 425 494 427 496C430 499 432 500 436 501C438 502 445 502 447 501ZM413 401C378 366 373 361 373 360C373 360 389 344 410 324C420 314 431 303 436 299C440 294 444 291 445 291C446 290 514 359 514 360C514 361 506 368 496 378C487 387 471 402 461 412C451 422 442 430 442 430C441 430 428 417 413 401Z"/><path style="fill:#c09862" d="M653 489C653 488 653 252 653 242L654 235L656 235L659 235L659 362L659 489L656 489C655 489 654 489 653 489ZM944 428C931 427 918 420 910 409C908 406 903 398 902 395C898 383 898 368 901 356C905 339 917 324 932 318C939 315 943 315 953 315C963 315 967 315 972 318C981 322 990 331 994 339C996 346 998 359 996 360C996 360 979 360 958 360C924 360 921 361 921 361C920 363 921 378 922 383C925 395 928 401 935 407C942 413 948 416 958 416C968 417 975 415 983 409C987 407 989 405 992 400C995 395 997 395 997 397C996 400 994 404 991 409C982 421 969 428 953 428C950 428 946 428 944 428ZM1146 428C1137 426 1130 422 1126 416C1124 413 1123 411 1122 407C1121 406 1121 394 1121 370C1121 342 1121 334 1120 332C1120 331 1118 329 1117 328C1115 326 1112 325 1107 325C1106 325 1106 325 1106 324C1106 323 1107 323 1115 321C1121 320 1129 318 1133 317C1137 316 1141 315 1141 315C1142 315 1142 320 1142 356C1142 401 1142 400 1145 406C1148 411 1151 414 1157 415C1160 416 1169 416 1173 415C1179 413 1185 409 1190 404L1192 402L1192 367L1192 333L1191 331C1189 328 1187 326 1183 325C1181 325 1179 324 1178 324C1177 324 1177 324 1177 323C1177 322 1178 322 1179 322C1182 321 1184 321 1199 318C1209 316 1212 316 1212 316C1212 316 1212 337 1212 362C1212 386 1213 407 1213 408C1213 412 1216 415 1218 416C1219 416 1221 417 1224 417C1227 417 1228 417 1228 418C1228 419 1227 419 1226 419C1225 420 1212 423 1203 425C1198 427 1194 428 1193 428C1192 428 1192 427 1192 418C1192 413 1192 408 1192 408C1191 408 1190 410 1189 411C1186 414 1177 421 1173 424C1166 427 1162 428 1155 428C1151 428 1147 428 1146 428ZM1258 428C1252 427 1246 425 1237 421L1233 419L1234 404C1234 389 1234 388 1235 388C1236 388 1236 389 1237 396C1239 403 1243 410 1249 416C1255 422 1262 425 1270 424C1274 424 1275 424 1279 422C1281 421 1283 420 1284 418C1291 410 1291 397 1283 389C1280 386 1278 385 1269 381C1252 374 1246 371 1242 365C1235 358 1233 350 1235 339C1237 328 1245 319 1258 316C1262 315 1264 315 1272 315C1279 315 1281 315 1285 316C1291 317 1299 320 1300 321L1302 322L1302 335C1302 346 1301 348 1301 349C1300 349 1299 348 1298 345C1296 337 1294 332 1288 327C1283 321 1277 318 1270 318C1262 318 1256 322 1253 328C1252 331 1252 332 1252 336C1252 340 1252 341 1253 344C1256 349 1261 353 1276 359C1284 363 1292 367 1295 370C1302 375 1306 382 1308 389C1310 407 1300 421 1282 427C1278 428 1277 428 1270 428C1265 428 1260 428 1258 428ZM875 426C873 424 869 418 857 404C853 399 848 394 847 393C846 391 844 389 842 386C832 373 825 365 820 359C817 355 813 350 810 348C808 345 804 339 800 335C791 325 789 321 775 305C769 297 763 290 762 289C762 288 761 288 760 288C760 288 760 310 760 340C760 383 760 394 761 399C761 405 762 409 764 412C765 414 769 418 772 420C774 421 780 422 784 423C787 423 788 424 787 425C787 425 782 426 758 426L729 426L729 424C729 423 729 423 733 423C735 422 739 421 740 421C746 419 750 413 753 404C754 401 754 399 754 341L754 281L752 278C750 274 743 266 739 264C738 264 735 263 733 262C730 262 729 262 729 261C729 260 729 260 729 260C729 259 737 259 751 259L772 259L774 261C775 263 789 280 798 290C801 294 809 304 816 312C823 321 830 330 832 332C834 335 839 341 843 346C847 351 853 358 857 362C862 369 872 381 874 383C874 384 875 384 875 384C875 384 875 364 875 334C875 291 875 284 874 281C873 274 868 267 863 265C860 264 853 262 851 262C849 262 848 261 849 260C850 259 854 259 877 259L905 259L905 260C905 262 905 262 901 262C890 264 885 269 882 280C882 282 882 302 882 355L881 428L879 428C877 428 877 428 875 426ZM995 425C994 424 995 423 997 423C998 423 1005 421 1007 419C1008 419 1010 417 1011 416C1014 414 1022 403 1029 394C1033 390 1036 385 1037 384C1041 379 1044 376 1044 375C1044 375 1042 372 1040 370C1036 365 1032 359 1019 339C1011 328 1009 326 1007 324C1004 322 999 320 998 320C996 320 995 319 995 318C995 318 995 317 997 317C999 317 1009 317 1020 317C1031 317 1042 317 1045 317C1050 318 1050 318 1050 319C1050 320 1050 320 1047 320C1041 321 1037 324 1037 328C1037 330 1038 331 1042 337C1048 347 1057 359 1057 359C1057 359 1059 357 1060 355C1062 353 1064 350 1065 348C1070 341 1075 334 1076 333C1078 329 1078 325 1075 323C1074 321 1070 320 1067 320C1065 320 1064 319 1065 318C1065 317 1070 317 1085 317L1105 317L1105 318C1105 319 1105 320 1104 320C1101 320 1098 321 1095 323C1091 324 1086 330 1080 338C1077 341 1074 346 1071 349C1069 352 1065 356 1063 359L1060 364L1062 367C1063 368 1066 372 1068 375C1070 377 1072 381 1074 382C1075 384 1076 387 1077 388C1078 389 1083 396 1088 403C1093 410 1098 417 1100 418C1102 420 1106 422 1110 423C1113 423 1115 424 1114 425C1113 425 1101 425 1085 425C1058 425 1058 425 1058 424C1058 423 1058 423 1061 423C1064 423 1067 421 1069 420C1071 418 1070 412 1065 406C1065 406 1062 401 1059 397C1053 388 1047 380 1046 380C1046 380 1045 381 1044 383C1043 384 1039 390 1035 394C1025 408 1024 411 1024 415C1023 419 1026 421 1032 423C1035 423 1036 424 1035 425C1035 425 1028 426 1015 426C1002 426 995 425 995 425ZM975 356C976 356 976 354 975 349C975 343 975 341 974 338C969 325 960 318 948 319C942 319 935 323 931 329C926 336 923 342 922 354L921 356L936 356C952 356 974 356 975 356Z"/><path style="fill:var(--text, #1b2124)" d="M1424 430C1410 429 1399 426 1388 421C1372 413 1361 402 1354 387C1346 372 1344 356 1346 339C1348 319 1355 303 1370 288C1376 281 1390 273 1401 269C1412 265 1423 263 1436 263C1449 263 1459 265 1470 268C1477 270 1486 274 1487 275C1488 275 1488 280 1488 296C1488 315 1488 316 1487 316C1486 317 1485 316 1484 315C1483 308 1481 303 1479 296C1476 290 1466 280 1460 275C1447 268 1429 267 1413 272C1395 279 1382 295 1375 319C1370 337 1371 361 1376 379C1386 409 1406 425 1434 425C1441 425 1447 424 1453 422C1467 417 1478 404 1483 387C1486 379 1486 378 1487 378C1488 378 1489 378 1489 379C1489 379 1489 386 1489 399L1489 419L1488 419C1484 422 1464 427 1453 429C1446 430 1431 431 1424 430ZM1739 428C1739 428 1734 418 1728 405C1722 393 1713 376 1709 368C1705 360 1700 348 1697 343C1695 338 1689 327 1685 318C1680 309 1676 301 1676 299L1674 296L1674 312C1674 321 1674 347 1673 368C1673 405 1673 409 1674 411C1677 420 1680 423 1690 424C1695 425 1695 425 1695 427L1695 428L1660 428C1622 429 1622 429 1616 425C1615 425 1612 423 1611 421C1607 416 1593 396 1572 364C1567 356 1566 355 1564 354C1561 353 1559 353 1551 352C1546 352 1544 352 1544 353C1543 353 1543 367 1543 383C1544 411 1544 413 1545 416C1546 422 1548 423 1557 424C1562 425 1562 425 1562 426C1562 427 1562 428 1561 428C1560 428 1551 429 1531 428C1514 428 1501 428 1500 428C1500 428 1500 427 1500 426C1500 425 1500 425 1505 424C1511 424 1515 421 1517 417C1518 415 1518 410 1518 349C1519 292 1518 283 1518 281C1516 275 1513 272 1506 271C1500 270 1500 270 1499 269C1499 266 1497 267 1539 266C1579 266 1580 266 1589 269C1598 271 1605 275 1611 281C1617 287 1620 293 1622 303C1623 312 1620 323 1613 330C1609 336 1602 341 1594 344C1591 345 1589 346 1588 346L1587 346L1589 349C1592 352 1597 360 1608 375C1632 410 1637 416 1642 420C1646 422 1648 423 1651 423C1658 423 1662 418 1664 408C1665 403 1666 365 1666 321L1666 285L1664 281C1662 275 1657 272 1649 271C1644 270 1644 270 1645 268L1645 267L1667 267C1679 267 1690 267 1690 267C1690 267 1693 273 1696 280C1699 287 1705 299 1709 308C1721 333 1725 341 1731 352C1742 376 1750 393 1751 393C1751 393 1756 383 1762 370C1789 316 1813 268 1814 267C1815 267 1816 266 1836 266C1857 266 1857 267 1858 268C1859 269 1858 270 1856 270C1853 270 1846 272 1844 273C1841 275 1839 277 1837 281C1836 284 1836 284 1836 302C1836 331 1838 405 1839 411C1840 420 1844 423 1853 424C1855 424 1857 425 1858 425C1859 426 1859 427 1858 428C1858 428 1849 428 1824 428L1791 428L1791 427C1791 425 1791 425 1794 425C1802 424 1803 423 1805 422C1810 420 1812 414 1812 406C1811 402 1811 374 1809 318C1809 306 1809 296 1809 296C1809 295 1809 295 1809 295C1809 295 1808 296 1807 298C1806 299 1801 311 1794 324C1781 352 1771 372 1765 384C1751 413 1743 428 1742 429C1741 429 1740 429 1739 428ZM1566 345C1576 344 1581 342 1586 337C1590 333 1592 329 1594 322C1598 305 1593 288 1583 279C1577 274 1572 272 1560 272C1550 272 1546 273 1545 275C1544 276 1544 276 1544 311L1544 345L1546 346C1551 346 1560 346 1566 345Z"/></svg>
       </a>
-      <div class="nav-links" role="menubar">
-        <a href="#features" role="menuitem">Features</a>
-        <a href="#integrations" role="menuitem">Integrations</a>
-        <a href="#pricing" role="menuitem">Pricing</a>
-        <a href="#faq" role="menuitem">FAQ</a>
+      <div class="nav-links" id="nav-links">
+        <a href="#features">Features</a>
+        <a href="#integrations">Integrations</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://portal.nexus-crm.co.uk" class="mobile-only">Sign In</a>
       </div>
       <div class="nav-cta">
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark/light theme" title="Toggle theme">
@@ -554,6 +606,9 @@
         </button>
         <a href="https://portal.nexus-crm.co.uk" class="nav-signin">Sign In</a>
         <a href="https://diarypath.tech/book/p3-technologies/p3-demo" class="btn-primary">Book a Demo</a>
+        <button class="nav-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links" onclick="toggleMenu(this)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
       </div>
     </div>
   </nav>
@@ -582,37 +637,32 @@
       </div>
     </section>
     <div class="container">
-      <div class="preview-wrap" role="img" aria-label="Nexus CRM dashboard preview">
+      <div class="preview-wrap">
         <div class="preview-bar">
           <div class="preview-dot" style="background:#c45c5c" aria-hidden="true"></div>
           <div class="preview-dot" style="background:#c8a96e" aria-hidden="true"></div>
           <div class="preview-dot" style="background:#52a37a" aria-hidden="true"></div>
           <span class="preview-url">portal.nexus-crm.co.uk</span>
         </div>
-        <div class="preview-body">
-          <div class="preview-sidebar">
-            <div class="preview-logo-row">
-              <div class="p-logo-sq"></div>
-              <div class="p-logo-text">Nexus CRM</div>
+        <img class="shot" src="/screens/pipeline.png" alt="The Nexus CRM pipeline board, with cases grouped by stage and the total pipeline value" width="1800" height="1000" fetchpriority="high" onerror="this.remove()" />
+        <div class="mock-app" role="img" aria-label="The Nexus CRM pipeline board, with cases grouped by stage and the total pipeline value">
+          <aside class="mk-side" aria-hidden="true">
+            <div class="mk-brand"><span class="mk-mark"></span>Nexus CRM</div>
+            <div class="mk-nav active">Pipeline</div>
+            <div class="mk-nav">Clients</div>
+            <div class="mk-nav">Tasks</div>
+            <div class="mk-nav">Commission</div>
+            <div class="mk-nav">Renewals</div>
+            <div class="mk-nav">Signatures</div>
+          </aside>
+          <div class="mk-main" aria-hidden="true">
+            <div class="mk-stats">
+              <div class="mk-stat"><span>Pipeline</span><b>£6.8M</b></div>
+              <div class="mk-stat"><span>Clients</span><b class="c-ok">47</b></div>
+              <div class="mk-stat"><span>Live deals</span><b class="c-info">23</b></div>
+              <div class="mk-stat"><span>Fees due this month</span><b class="c-lav">£38.4k</b></div>
             </div>
-            <div class="p-nav-item active"></div>
-            <div class="p-nav-item"></div>
-            <div class="p-nav-item"></div>
-            <div class="p-nav-item"></div>
-            <div class="p-nav-item"></div>
-          </div>
-          <div class="preview-main">
-            <div class="p-stats">
-              <div class="p-stat"><div class="p-stat-label"></div><div class="p-stat-val" style="background:rgba(200,169,110,.3)"></div></div>
-              <div class="p-stat"><div class="p-stat-label"></div><div class="p-stat-val" style="background:rgba(82,163,122,.3)"></div></div>
-              <div class="p-stat"><div class="p-stat-label"></div><div class="p-stat-val" style="background:rgba(79,135,192,.3)"></div></div>
-              <div class="p-stat"><div class="p-stat-label"></div><div class="p-stat-val" style="background:rgba(139,111,212,.3)"></div></div>
-            </div>
-            <div class="p-row">
-              <div class="p-card"><div class="p-card-title"></div><div class="p-line"></div><div class="p-line"></div><div class="p-line"></div><div class="p-line"></div></div>
-              <div class="p-card"><div class="p-card-title"></div><div class="p-line"></div><div class="p-line"></div><div class="p-line"></div><div class="p-line"></div></div>
-            </div>
-            <div class="p-card"><div class="p-card-title"></div><div class="p-line"></div><div class="p-line"></div></div>
+            <div class="mk-board"><div class="mk-col"><div class="mk-col-head"><span>Enquiry</span><b>£1.2M</b></div><div class="mk-card"><div class="mk-card-name">Ashford Lettings Ltd</div><div class="mk-card-row"><span class="mk-chip">BTL</span><span class="mk-amt">£420k</span></div></div><div class="mk-card"><div class="mk-card-name">Bramley Homes Ltd</div><div class="mk-card-row"><span class="mk-chip">Development</span><span class="mk-amt">£780k</span></div></div></div><div class="mk-col"><div class="mk-col-head"><span>DIP</span><b>£1.5M</b></div><div class="mk-card"><div class="mk-card-name">Corve Street SPV</div><div class="mk-card-row"><span class="mk-chip">HMO</span><span class="mk-amt">£610k</span></div></div><div class="mk-card"><div class="mk-card-name">Hollins Retail Ltd</div><div class="mk-card-row"><span class="mk-chip">Commercial</span><span class="mk-amt">£890k</span></div></div></div><div class="mk-col"><div class="mk-col-head"><span>Submitted</span><b>£1.9M</b></div><div class="mk-card"><div class="mk-card-name">Denholme Developments</div><div class="mk-card-row"><span class="mk-chip">Bridging</span><span class="mk-amt">£1.1M</span></div></div><div class="mk-card"><div class="mk-card-name">Kestrel Lane Ltd</div><div class="mk-card-row"><span class="mk-chip">Business Loan</span><span class="mk-amt">£250k</span></div></div></div><div class="mk-col"><div class="mk-col-head"><span>Offered</span><b>£1.4M</b></div><div class="mk-card"><div class="mk-card-name">Greyfriars Property Ltd</div><div class="mk-card-row"><span class="mk-chip">Holiday Let</span><span class="mk-amt">£315k</span></div></div><div class="mk-card"><div class="mk-card-name">Marston Estates</div><div class="mk-card-row"><span class="mk-chip">BTL</span><span class="mk-amt">£1.1M</span></div></div></div></div></div>
           </div>
         </div>
         <div class="preview-glow" aria-hidden="true"></div>
@@ -620,7 +670,7 @@
     </div>
     <section class="logos-section" aria-label="Integrations and compatibility">
       <div class="container">
-        <div class="logos-label plain-label">Connected to the tools brokers rely on</div>
+        <div class="logos-label">Connected to the tools brokers rely on</div>
         <div class="logos-row">
           <span class="logo-pill">Twenty7Tec</span>
           <span class="logo-pill">Companies House</span>
@@ -648,8 +698,7 @@
         <p class="section-sub">HubSpot doesn't know what a DIP is. Salesforce has never heard of an LTV. You shouldn't need to explain your business to your own software.</p>
         <div class="problem-grid">
           <div class="problem-card bad" role="region" aria-label="Problems with generic CRMs">
-            <div class="problem-card-label">Generic CRM</div>
-            <div class="problem-card-title">Built for sales teams</div>
+            <div class="problem-card-title">Generic CRMs</div>
             <div class="problem-item"><div class="p-icon x" aria-hidden="true">&#10005;</div><span>No idea what BTL, bridging, development finance or a business loan is. You build every field yourself</span></div>
             <div class="problem-item"><div class="p-icon x" aria-hidden="true">&#10005;</div><span>No DIP, Packaged or Submitted stages. You bend your process to fit their software</span></div>
             <div class="problem-item"><div class="p-icon x" aria-hidden="true">&#10005;</div><span>Every case rekeyed into Twenty7Tec, every company looked up by hand</span></div>
@@ -658,8 +707,7 @@
             <div class="problem-item"><div class="p-icon x" aria-hidden="true">&#10005;</div><span>Priced per seat for enterprise sales teams</span></div>
           </div>
           <div class="problem-card good" role="region" aria-label="Nexus CRM advantages">
-            <div class="problem-card-label">Nexus CRM</div>
-            <div class="problem-card-title">Built for commercial finance</div>
+            <div class="problem-card-title">Nexus CRM</div>
             <div class="problem-item"><div class="p-icon ok" aria-hidden="true">&#10003;</div><span>BTL, bridging, development, HMO, commercial and business loans ready on day one. Nothing to configure</span></div>
             <div class="problem-item"><div class="p-icon ok" aria-hidden="true">&#10003;</div><span>Your real stages: Enquiry, DIP, Packaged, Submitted, Offered, In Legals, Completed</span></div>
             <div class="problem-item"><div class="p-icon ok" aria-hidden="true">&#10003;</div><span>Push cases to Twenty7Tec and pull the full Companies House record in one click</span></div>
@@ -670,9 +718,9 @@
         </div>
       </div>
     </section>
-    <section class="loan-types" aria-labelledby="loan-types-heading">
+    <section class="loan-types" id="products" aria-labelledby="loan-types-heading">
       <div class="container">
-        <h3 id="loan-types-heading" class="plain-label">Built for every product type</h3>
+        <h3 class="loan-heading" id="loan-types-heading">Built for every product type</h3>
         <div class="loan-grid" role="list">
           <div class="loan-card" role="listitem"><div class="loan-name">BTL</div><div class="loan-desc">Buy to let</div></div>
           <div class="loan-card" role="listitem"><div class="loan-name">Bridging</div><div class="loan-desc">Short term</div></div>
@@ -688,6 +736,91 @@
       <div class="container">
         <h2 id="features-heading">Everything a broker<br /><em>actually needs.</em></h2>
         <p class="section-sub">No feature bloat. No paying for tools you'll never use. Just the things that make your working day faster, cleaner and more profitable.</p>
+        <div class="spotlights"><article class="spot">
+            <div class="spot-text">
+              <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="17" x2="8" y2="13"/><line x1="12" y1="17" x2="12" y2="11"/><line x1="16" y1="17" x2="16" y2="14"/></svg></div>
+              <h3 class="spot-title">Accounts read for you. EBITDA worked out.</h3>
+              <p class="spot-body">Drop a client's accounts onto a business loan case. Nexus reads the figures and works out turnover, profit and EBITDA for every year, ready to present to the lender.</p>
+              <ul class="spot-list"><li>No retyping from PDFs</li><li>Every year side by side</li><li>Lands in the case financials automatically</li></ul>
+            </div>
+            <div class="spot-visual"><div class="spot-frame">
+              <div class="preview-bar"><div class="preview-dot" style="background:#c45c5c" aria-hidden="true"></div><div class="preview-dot" style="background:#c8a96e" aria-hidden="true"></div><div class="preview-dot" style="background:#52a37a" aria-hidden="true"></div><span class="preview-url">portal.nexus-crm.co.uk</span></div>
+              <img class="shot" src="/screens/accounts.png" alt="The Accounts Reader showing turnover, profit and EBITDA for three years" width="1200" height="800" onerror="this.remove()" />
+              <div class="mock-panel" role="img" aria-label="The Accounts Reader showing turnover, profit and EBITDA for three years"><div class="mk-drop"><span class="mk-file">Accounts_FY2025.pdf</span><span class="mk-ok">Read</span></div>
+              <table class="mk-table" aria-hidden="true">
+                <thead><tr><th></th><th>FY2023</th><th>FY2024</th><th>FY2025</th></tr></thead>
+                <tbody>
+                  <tr><td>Turnover</td><td>£1.42M</td><td>£1.61M</td><td>£1.88M</td></tr>
+                  <tr><td>Profit before tax</td><td>£148k</td><td>£171k</td><td>£203k</td></tr>
+                  <tr><td>Depreciation</td><td>£36k</td><td>£41k</td><td>£44k</td></tr>
+                  <tr><td>Interest</td><td>£18k</td><td>£16k</td><td>£15k</td></tr>
+                  <tr class="mk-total"><td>EBITDA</td><td>£202k</td><td>£228k</td><td>£262k</td></tr>
+                </tbody>
+              </table></div>
+            </div></div>
+          </article><article class="spot flip">
+            <div class="spot-text">
+              <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div>
+              <h3 class="spot-title">Send for signature without leaving the case.</h3>
+              <p class="spot-body">NexusSign sends documents straight from the case. Your client verifies with a one time email code, signs on any phone, and the signed copy with its audit trail files itself back.</p>
+              <ul class="spot-list"><li>Your own firm's branding on every email</li><li>Unlimited documents for £4.99 a month</li><li>Full audit trail saved to the case</li></ul>
+            </div>
+            <div class="spot-visual"><div class="spot-frame">
+              <div class="preview-bar"><div class="preview-dot" style="background:#c45c5c" aria-hidden="true"></div><div class="preview-dot" style="background:#c8a96e" aria-hidden="true"></div><div class="preview-dot" style="background:#52a37a" aria-hidden="true"></div><span class="preview-url">portal.nexus-crm.co.uk</span></div>
+              <img class="shot" src="/screens/nexussign.png" alt="A NexusSign document showing each step from sent to signed" width="1200" height="800" onerror="this.remove()" />
+              <div class="mock-panel" role="img" aria-label="A NexusSign document showing each step from sent to signed"><div class="mk-doc" aria-hidden="true">
+                <div class="mk-doc-head"><span class="mk-file">Terms of Business.pdf</span><span class="mk-ok">Signed</span></div>
+                <div class="mk-lines"><i></i><i></i><i></i><i class="short"></i></div>
+                <div class="mk-sig"><span>Signed by the client</span><em>J. Fenwick</em></div>
+              </div>
+              <ul class="mk-timeline" aria-hidden="true">
+                <li><b>Sent from the case</b><span>09:14</span></li>
+                <li><b>Opened on mobile</b><span>09:31</span></li>
+                <li><b>Email code verified</b><span>09:32</span></li>
+                <li class="done"><b>Signed, filed to the case</b><span>09:33</span></li>
+              </ul></div>
+            </div></div>
+          </article><article class="spot">
+            <div class="spot-text">
+              <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 22V4"/><path d="M4 4h13l-2 4 2 4H4"/></svg></div>
+              <h3 class="spot-title">Red Flag Alert, right on the case.</h3>
+              <p class="spot-body">Connect your own Red Flag Alert account and see the rating and risk flags on every limited company client before you approach a lender.</p>
+              <ul class="spot-list"><li>Rating and risk flags at a glance</li><li>Uses your existing Red Flag account</li><li>Sits next to the Companies House record</li></ul>
+            </div>
+            <div class="spot-visual"><div class="spot-frame">
+              <div class="preview-bar"><div class="preview-dot" style="background:#c45c5c" aria-hidden="true"></div><div class="preview-dot" style="background:#c8a96e" aria-hidden="true"></div><div class="preview-dot" style="background:#52a37a" aria-hidden="true"></div><span class="preview-url">portal.nexus-crm.co.uk</span></div>
+              <img class="shot" src="/screens/redflag.png" alt="A company record showing its Red Flag Alert rating and risk checks" width="1200" height="800" onerror="this.remove()" />
+              <div class="mock-panel" role="img" aria-label="A company record showing its Red Flag Alert rating and risk checks"><div class="mk-co" aria-hidden="true">
+                <div><div class="mk-co-name">Fenwick Holdings Ltd</div><div class="mk-co-sub">Limited company, trading since 2014</div></div>
+                <div class="mk-rating">Gold</div>
+              </div>
+              <ul class="mk-checks" aria-hidden="true">
+                <li><span>CCJs</span><b class="c-ok">None</b></li>
+                <li><span>Accounts filed</span><b class="c-ok">Up to date</b></li>
+                <li><span>Director changes, 12 months</span><b>1</b></li>
+                <li><span>Trading status</span><b class="c-ok">Active</b></li>
+              </ul></div>
+            </div></div>
+          </article><article class="spot flip">
+            <div class="spot-text">
+              <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M6 15h4"/><path d="M14 15h4"/></svg></div>
+              <h3 class="spot-title">Invoices straight from the case.</h3>
+              <p class="spot-body">Build a branded PDF invoice with your logo and bank details and email it to the client in one go. Lender proc fee invoices have their own numbering and remember each lender.</p>
+              <ul class="spot-list"><li>Your logo and bank details</li><li>Proc fee invoices with their own numbering</li><li>Optional card payments through your own Stripe account</li></ul>
+            </div>
+            <div class="spot-visual"><div class="spot-frame">
+              <div class="preview-bar"><div class="preview-dot" style="background:#c45c5c" aria-hidden="true"></div><div class="preview-dot" style="background:#c8a96e" aria-hidden="true"></div><div class="preview-dot" style="background:#52a37a" aria-hidden="true"></div><span class="preview-url">portal.nexus-crm.co.uk</span></div>
+              <img class="shot" src="/screens/invoice.png" alt="A branded PDF invoice built from a case" width="1200" height="800" onerror="this.remove()" />
+              <div class="mock-panel" role="img" aria-label="A branded PDF invoice built from a case"><div class="mk-inv" aria-hidden="true">
+                <div class="mk-inv-head"><div class="mk-inv-logo">Your logo</div><div class="mk-inv-no"><b>Invoice</b><span>INV-0042</span></div></div>
+                <div class="mk-inv-line"><span>Broker fee, 14 Kestrel Lane bridge</span><b>£1,995.00</b></div>
+                <div class="mk-inv-line"><span>Valuation fee, paid on your behalf</span><b>£650.00</b></div>
+                <div class="mk-inv-total"><span>Total due</span><b>£2,645.00</b></div>
+                <div class="mk-inv-foot"><span>Bank details printed on every invoice</span><span class="mk-btn">Email to client</span></div>
+              </div></div>
+            </div></div>
+          </article></div>
+        <h3 class="grid-heading">And everything else a broker needs</h3>
         <div class="features-grid" role="list">
           <article class="feature-card" role="listitem">
             <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div>
@@ -698,50 +831,20 @@
           <article class="feature-card" role="listitem">
             <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div>
             <h3 class="feature-title">One Book, Whole Team</h3>
-            <p class="feature-body">Your whole firm works from one shared client book. Filter the pipeline, tasks and reports by any adviser in one click, and see who is working on what.</p>
+            <p class="feature-body">Your whole firm works from one shared client book. Filter the pipeline, tasks and reports by any adviser in one click, and see who is working on what. Hand a task to a colleague in a click and it moves to their list.</p>
             <span class="feature-tag">Team view</span>
           </article>
           <article class="feature-card" role="listitem">
             <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
             <h3 class="feature-title">Companies House Integration</h3>
-            <p class="feature-body">Client enters their company name. Nexus automatically pulls their registered address, company number, directors, SIC code and trading status. No manual searching.</p>
+            <p class="feature-body">Type the company name and Nexus pulls their registered address, company number, directors, SIC code and trading status. No manual searching.</p>
             <span class="feature-tag">Auto populated</span>
-          </article>
-          <article class="feature-card" role="listitem">
-            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="17" x2="8" y2="13"/><line x1="12" y1="17" x2="12" y2="11"/><line x1="16" y1="17" x2="16" y2="14"/></svg></div>
-            <h3 class="feature-title">Accounts Reader and EBITDA</h3>
-            <p class="feature-body">Drop a client's accounts onto a business loan case. Nexus reads the figures and works out turnover, profit and EBITDA for each year, ready for the lender. No retyping from PDFs, no spreadsheet.</p>
-            <span class="feature-tag">Business loans</span>
-          </article>
-          <article class="feature-card" role="listitem">
-            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div>
-            <h3 class="feature-title">NexusSign E-Signatures</h3>
-            <p class="feature-body">Send documents for signature straight from the case. Clients sign on any phone after a one time email code, and the signed copy with its full audit trail files itself back to the case.</p>
-            <span class="feature-tag">Optional add on</span>
-          </article>
-          <article class="feature-card" role="listitem">
-            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 22V4"/><path d="M4 4h13l-2 4 2 4H4"/></svg></div>
-            <h3 class="feature-title">Red Flag Alert Built In</h3>
-            <p class="feature-body">Check the company in front of you without leaving the case. Connect your own Red Flag Alert account and see its rating and risk flags on every limited company client, before you approach a lender.</p>
-            <span class="feature-tag">Your own account</span>
           </article>
           <article class="feature-card" role="listitem">
             <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
             <h3 class="feature-title">Twenty7Tec Sync</h3>
             <p class="feature-body">Push clients and cases from Nexus directly into Twenty7Tec. No double entry, no switching between systems. One click and it's done.</p>
             <span class="feature-tag">Push to T7T</span>
-          </article>
-          <article class="feature-card" role="listitem">
-            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M6 15h4"/><path d="M14 15h4"/></svg></div>
-            <h3 class="feature-title">Invoices From the Case</h3>
-            <p class="feature-body">Build a branded PDF invoice from any case, with your logo and bank details, and email it to the client in one go. Lender proc fee invoices have their own numbering and remember each lender. Prefer card payments? Connect your own Stripe account too.</p>
-            <span class="feature-tag">PDF &amp; Stripe</span>
-          </article>
-          <article class="feature-card" role="listitem">
-            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="5" height="18" rx="1"/><rect x="10" y="8" width="5" height="13" rx="1"/><rect x="17" y="5" width="5" height="16" rx="1"/></svg></div>
-            <h3 class="feature-title">Smart Automation</h3>
-            <p class="feature-body">Connect your intake forms. When a client submits, they're created in your CRM instantly. Documents, notifications and follow up tasks triggered automatically.</p>
-            <span class="feature-tag">Automated</span>
           </article>
           <article class="feature-card" role="listitem">
             <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
@@ -762,6 +865,18 @@
             <span class="feature-tag">Retention</span>
           </article>
           <article class="feature-card" role="listitem">
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M9 2h6"/></svg></div>
+            <h3 class="feature-title">Bridging Exit Alerts</h3>
+            <p class="feature-body">Every bridge is flagged at 50% and 75% of its term from completion, so exits never creep up on you or your client.</p>
+            <span class="feature-tag">Term tracking</span>
+          </article>
+          <article class="feature-card" role="listitem">
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6"/></svg></div>
+            <h3 class="feature-title">Development Finance, Done Properly</h3>
+            <p class="feature-body">Capture purchase price or current value, the initial loan and the development funds separately. Nexus shows LTV on the initial loan and loan to GDV including the build costs.</p>
+            <span class="feature-tag">LTV &amp; LTGDV</span>
+          </article>
+          <article class="feature-card" role="listitem">
             <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
             <h3 class="feature-title">Regulated Cases</h3>
             <p class="feature-body">Reg. Bridge and Reg. Mortgage sit alongside your commercial products, each with its own fact find: needs, exit or mortgage requirements, and declaration. Export the lot as a PDF for the file.</p>
@@ -774,41 +889,23 @@
             <span class="feature-tag">Word upload</span>
           </article>
           <article class="feature-card" role="listitem">
-            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6"/></svg></div>
-            <h3 class="feature-title">Development Finance, Done Properly</h3>
-            <p class="feature-body">Capture purchase price or current value, the initial loan and the development funds separately. Nexus shows LTV on the initial loan and loan to GDV including the build costs.</p>
-            <span class="feature-tag">LTV &amp; LTGDV</span>
-          </article>
-          <article class="feature-card" role="listitem">
-            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M9 2h6"/></svg></div>
-            <h3 class="feature-title">Bridging Exit Alerts</h3>
-            <p class="feature-body">Every bridge is flagged at 50% and 75% of its term from completion, so exits never creep up on you or your client.</p>
-            <span class="feature-tag">Term tracking</span>
-          </article>
-          <article class="feature-card" role="listitem">
-            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H14a4 4 0 0 1 4 4v5.5"/></svg></div>
             <h3 class="feature-title">Linked Cases and Duplicate Check</h3>
             <p class="feature-body">Link a bridge to the mortgage that refinances it so the whole journey sits together. Adding a client warns you if that person or company is already on the system.</p>
             <span class="feature-tag">Cleaner records</span>
-          </article>
-          <article class="feature-card" role="listitem">
-            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
-            <h3 class="feature-title">Tasks You Can Hand Over</h3>
-            <p class="feature-body">Tasks stay private to each user, and you can assign one to a colleague in a click. Once assigned, it moves to their list so nothing is done twice.</p>
-            <span class="feature-tag">Task assignment</span>
           </article>
         </div>
       </div>
     </section>
     <section class="how" aria-labelledby="how-heading">
       <div class="container">
-        <h2 id="how-heading" style="text-align:center; max-width:500px; margin:0 auto 16px"><em>One form.</em> Everything else is automatic.</h2>
-        <p class="section-sub" style="text-align:center; margin:0 auto 52px">Send your intake form to a client. By the time you open Nexus, everything is already done.</p>
+        <h2 id="how-heading" style="text-align:center; max-width:560px; margin:0 auto 16px"><em>Add a client.</em> Nexus does the rest.</h2>
+        <p class="section-sub" style="text-align:center; margin:0 auto 52px">Type a company name and the record builds itself. No copying from Companies House, no rekeying into Twenty7Tec.</p>
         <div class="steps" role="list">
-          <div class="step" role="listitem"><div class="step-num" aria-hidden="true">1</div><div class="step-title">Client fills in your form</div><p class="step-body">You send a branded intake form. Client enters their details, limited company name and requirements.</p></div>
-          <div class="step" role="listitem"><div class="step-num" aria-hidden="true">2</div><div class="step-title">Companies House looked up</div><p class="step-body">Their company record is pulled automatically: registered address, directors, SIC code, incorporation date.</p></div>
-          <div class="step" role="listitem"><div class="step-num" aria-hidden="true">3</div><div class="step-title">Client appears in Nexus</div><p class="step-body">A full client record is created in your CRM. Your network system is updated. You get a notification.</p></div>
-          <div class="step" role="listitem"><div class="step-num" aria-hidden="true">4</div><div class="step-title">You pick it up</div><p class="step-body">Everything is already there. No copying, no rekeying, no chasing. Just open the record and start working.</p></div>
+          <div class="step" role="listitem"><div class="step-num" aria-hidden="true">1</div><div class="step-title">Add the company</div><p class="step-body">Start typing the company name. Nexus warns you if that person or company is already on your book.</p></div>
+          <div class="step" role="listitem"><div class="step-num" aria-hidden="true">2</div><div class="step-title">Companies House looked up</div><p class="step-body">Registered address, company number, directors, SIC code and status are pulled in for you.</p></div>
+          <div class="step" role="listitem"><div class="step-num" aria-hidden="true">3</div><div class="step-title">Case ready to work</div><p class="step-body">Pick the product and the case lands in your pipeline with the right fields for BTL, bridging, development or business loans.</p></div>
+          <div class="step" role="listitem"><div class="step-num" aria-hidden="true">4</div><div class="step-title">Move it forward</div><p class="step-body">Push it to Twenty7Tec, request documents through the secure vault and send for signature, all from the case.</p></div>
         </div>
       </div>
     </section>
@@ -834,24 +931,25 @@
           <div class="price-card" role="listitem" aria-label="Solo plan">
             <div class="price-name">Solo</div>
             <div class="price-amount"><span>£</span>49</div>
-            <div class="price-period">per month, billed monthly</div>
-            <div class="price-desc">For independent brokers managing their own pipeline.</div>
+            <div class="price-period">per user a month, up to 4 users</div>
+            <div class="price-desc">For independent brokers and small teams.</div>
             <div class="price-features">
-              <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>1 adviser</div>
-              <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Unlimited clients &amp; deals</div>
-              <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Companies House integration</div>
+              <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Every core feature included</div>
+              <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Unlimited clients &amp; cases</div>
+              <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Accounts Reader and EBITDA</div>
+              <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Companies House and Red Flag Alert</div>
+              <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>PDF and proc fee invoices</div>
               <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Twenty7Tec sync</div>
-              <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Branded client intake forms</div>
             </div>
             <a href="https://diarypath.tech/book/p3-technologies/p3-demo" class="btn-outline" style="display:block; text-align:center; padding:10px;">Book a Demo</a>
           </div>
-          <div class="price-card featured" role="listitem" aria-label="Team plan, most popular">
+          <div class="price-card featured" role="listitem" aria-label="Team plan, best value">
             <div class="price-name">Team</div>
             <div class="price-amount"><span>£</span>199</div>
-            <div class="price-period">per month, billed monthly</div>
-            <div class="price-desc">For growing brokerages with multiple advisers.</div>
+            <div class="price-period">a month for the whole team</div>
+            <div class="price-desc">For growing brokerages with up to 5 users.</div>
             <div class="price-features">
-              <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Up to 5 advisers</div>
+              <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Up to 5 users</div>
               <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Master broker dashboard</div>
               <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Adviser role management</div>
               <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Everything in Solo</div>
@@ -868,11 +966,11 @@
             <div class="price-features">
               <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Unlimited advisers</div>
               <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Customisable branding options</div>
-              <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Network-wide reporting</div>
+              <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Network wide reporting</div>
               <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Everything in Team</div>
               <div class="price-feature"><div class="pf-check" aria-hidden="true">&#10003;</div>Dedicated onboarding</div>
             </div>
-            <a href="#early-access" class="btn-outline" style="display:block; text-align:center; padding:10px;">Talk to Us</a>
+            <a href="mailto:hello@nexus-crm.co.uk?subject=Nexus%20Network%20plan" class="btn-outline" style="display:block; text-align:center; padding:10px;">Talk to Us</a>
           </div>
         </div>
 
@@ -893,14 +991,18 @@
         <div class="faq-list" role="list">
           <div class="faq-item" role="listitem"><div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false" role="button" tabindex="0">What makes Nexus different from HubSpot or Salesforce?<span class="faq-icon" aria-hidden="true">+</span></div><div class="faq-a">Nexus is built specifically for commercial finance, not adapted from a generic CRM. It understands BTL, bridging, development finance, DIP stages, LTV and lender workflows out of the box. You don't need to configure anything. It works the way you already work.</div></div>
           <div class="faq-item" role="listitem"><div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false" role="button" tabindex="0">Does it integrate with Twenty7Tec?<span class="faq-icon" aria-hidden="true">+</span></div><div class="faq-a">Yes. Push clients and deals from Nexus directly into Twenty7Tec as cases, no rekeying between systems. Requires API access from your T7T account manager.</div></div>
-          <div class="faq-item" role="listitem"><div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false" role="button" tabindex="0">How does the Companies House integration work?<span class="faq-icon" aria-hidden="true">+</span></div><div class="faq-a">When a client submits their intake form with their limited company name, Nexus automatically queries the Companies House API and pulls their registered address, company number, incorporation date, SIC codes, directors list and company status, all prepopulated into their client record before you even open it.</div></div>
-          <div class="faq-item" role="listitem"><div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false" role="button" tabindex="0">Can multiple advisers use it, and can I see their activity?<span class="faq-icon" aria-hidden="true">+</span></div><div class="faq-a">Yes. The Team plan supports up to 5 advisers. As the principal, you get a master broker view. You can see all clients, deals, tasks and activity across your whole firm, or filter by any individual adviser. Everyone in your firm works from the same shared client book.</div></div>
+          <div class="faq-item" role="listitem"><div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false" role="button" tabindex="0">How does the Companies House integration work?<span class="faq-icon" aria-hidden="true">+</span></div><div class="faq-a">Add a limited company client and Nexus queries Companies House for you, pulling the registered address, company number, incorporation date, SIC codes, directors and company status straight into the record. No manual searching.</div></div>
+          <div class="faq-item" role="listitem"><div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false" role="button" tabindex="0">Can multiple advisers use it, and can I see their activity?<span class="faq-icon" aria-hidden="true">+</span></div><div class="faq-a">Yes. The Team plan covers up to 5 users. As the principal, you get a master broker view. You can see all clients, deals, tasks and activity across your whole firm, or filter by any individual adviser. Everyone in your firm works from the same shared client book.</div></div>
 
           <div class="faq-item" role="listitem"><div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false" role="button" tabindex="0">What tools are there for business loans?<span class="faq-icon" aria-hidden="true">+</span></div><div class="faq-a">Business loans sit in the same pipeline as your property cases, with their own tool built in: the Accounts Reader. Drop the client's accounts onto the case and it reads them, then works out turnover, profit and EBITDA for each year, ready to present to the lender.</div></div>
           <div class="faq-item" role="listitem"><div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false" role="button" tabindex="0">Can clients sign documents electronically?<span class="faq-icon" aria-hidden="true">+</span></div><div class="faq-a">Yes, with NexusSign, an optional add on at £4.99 a month with unlimited documents. Send a document from the case, the client verifies with a one time email code and signs on any device, and the signed copy and audit trail are saved back to the case automatically. Signing emails carry your own firm's branding.</div></div>
           <div class="faq-item" role="listitem"><div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false" role="button" tabindex="0">Can I use Nexus for regulated cases?<span class="faq-icon" aria-hidden="true">+</span></div><div class="faq-a">Yes. Reg. Bridge and Reg. Mortgage are built in as products, each with its own fact find covering needs and objectives, the exit or mortgage requirements, and the advice declaration. You can export the full fact find as a PDF, and link a regulated bridge to the mortgage that refinances it.</div></div>
           <div class="faq-item" role="listitem"><div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false" role="button" tabindex="0">What optional extras are there?<span class="faq-icon" aria-hidden="true">+</span></div><div class="faq-a">NexusSign electronic signatures at £4.99 a month for the whole firm, RenewPath renewal outreach at £13.99 a month per adviser, and Portfolio Buddy for lender BTL portfolio templates from £8.99 a month or £99 a year. Add them when you sign up or at any time after.</div></div>
           <div class="faq-item" role="listitem"><div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false" role="button" tabindex="0">Is my data secure?<span class="faq-icon" aria-hidden="true">+</span></div><div class="faq-a">Yes. Nexus is hosted on enterprise grade infrastructure with row level security. Each firm's data is completely isolated from every other firm's. All data is stored in UK/EU data centres and encrypted at rest and in transit.</div></div>
+          <div class="faq-item" role="listitem"><div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false" role="button" tabindex="0">How quickly can we get started?<span class="faq-icon" aria-hidden="true">+</span></div><div class="faq-a">Book a demo, sign your Order Form and data processing agreement online, and we set your firm up for you. Every firm gets its own clean, private workspace and a personal walkthrough for the team.</div></div>
+          <div class="faq-item" role="listitem"><div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false" role="button" tabindex="0">What about the data in our old CRM?<span class="faq-icon" aria-hidden="true">+</span></div><div class="faq-a">We do not migrate data from other systems, so every firm starts on a clean book with no clutter carried over. Adding a limited company client takes seconds because Nexus pulls the details from Companies House, and fact find import can fill a case from a completed Word fact find.</div></div>
+          <div class="faq-item" role="listitem"><div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false" role="button" tabindex="0">Is there a contract, and can I cancel?<span class="faq-icon" aria-hidden="true">+</span></div><div class="faq-a">There is no long term contract. Nexus is billed monthly by Direct Debit and you can cancel at any time.</div></div>
+          <div class="faq-item" role="listitem"><div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false" role="button" tabindex="0">What support do we get?<span class="faq-icon" aria-hidden="true">+</span></div><div class="faq-a">Personal onboarding for every firm, then direct support from the team that builds Nexus at support@p3-technologies.co.uk. New features are added every month and every member firm gets a monthly update on what has changed.</div></div>
         </div>
       </div>
     </section>
@@ -919,7 +1021,7 @@
       <div class="container">
         <div class="cta-inner">
           <h2 id="cta-heading">See Nexus<br /><em>in action.</em></h2>
-          <p>Pick a time that suits you in our diary and answer a few quick questions so we can tailor the call. We will show you Nexus, then set your firm up, import your clients and get your team trained.</p>
+          <p>Pick a time that suits you in our diary and answer a few quick questions so we can tailor the call. We will show you Nexus, then set your firm up and get your team trained.</p>
           <a href="https://diarypath.tech/book/p3-technologies/p3-demo" class="btn-primary btn-lg" style="display:inline-block; margin-bottom:20px;">Book a Demo</a>
           <div class="cta-note">No long contracts &nbsp;·&nbsp; Personal onboarding &nbsp;·&nbsp; Cancel anytime</div>
           <div class="cta-msg" id="cta-msg" role="status" aria-live="polite"></div>
@@ -945,10 +1047,13 @@
         </div>
         <div class="footer-col">
           <h4>Product Types</h4>
-          <a href="#features">BTL Mortgages</a>
-          <a href="#features">Bridging Loans</a>
-          <a href="#features">Development Finance</a>
-          <a href="#features">HMO &amp; MUB</a>
+          <a href="#products">BTL Mortgages</a>
+          <a href="#products">Bridging Loans</a>
+          <a href="#products">Development Finance</a>
+          <a href="#products">HMO &amp; MUB</a>
+          <a href="#products">Commercial Mortgages</a>
+          <a href="#products">Holiday Lets</a>
+          <a href="#products">Business Loans</a>
         </div>
         <div class="footer-col">
           <h4>Contact</h4>
@@ -1006,7 +1111,7 @@
         const target = document.querySelector(a.getAttribute('href'));
         if (target) {
           e.preventDefault();
-          const offset = 70;
+          const offset = 84;
           window.scrollTo({ top: target.offsetTop - offset, behavior: 'smooth' });
         }
       });
@@ -1020,6 +1125,20 @@
         a.style.color = a.getAttribute('href') === '#' + current ? 'var(--gold)' : '';
       });
     }, { passive: true });
+
+    // Mobile menu
+    function toggleMenu(btn) {
+      const links = document.getElementById('nav-links');
+      const open = links.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    document.querySelectorAll('#nav-links a').forEach(a => a.addEventListener('click', () => {
+      const links = document.getElementById('nav-links');
+      links.classList.remove('open');
+      const b = document.querySelector('.nav-burger');
+      if (b) { b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-label', 'Open menu'); }
+    }));
 
     // Theme toggle
     function toggleTheme() {
